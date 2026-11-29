@@ -1,52 +1,8 @@
 {
-  "updatedAt": "2026-11-28T23:14:44.926Z",
-  "weather": {
-    "city": "Châlons-en-Champagne",
-    "current": {
-      "temp": 0,
-      "feelsLike": -4,
-      "code": 3,
-      "wind": 10,
-      "humidity": 87
-    },
-    "forecast": [
-      {
-        "date": "2026-11-29",
-        "code": 80,
-        "tmax": 3,
-        "tmin": 0
-      },
-      {
-        "date": "2026-11-30",
-        "code": 45,
-        "tmax": 4,
-        "tmin": 2
-      },
-      {
-        "date": "2026-12-01",
-        "code": 61,
-        "tmax": 7,
-        "tmin": 2
-      },
-      {
-        "date": "2026-12-02",
-        "code": 61,
-        "tmax": 10,
-        "tmin": 6
-      }
-    ]
-  },
+  "updatedAt": "2026-11-29T03:52:42.093Z",
+  "weather": null,
   "twitch": {
-    "live": [
-      {
-        "user": "thetangerineclub",
-        "displayName": "TheTangerineClub",
-        "game": "Music",
-        "viewers": 147,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d754a14-7a10-443a-a9e3-4e3774d30c71-profile_image-300x300.jpeg",
-        "url": "https://twitch.tv/thetangerineclub"
-      }
-    ],
+    "live": [],
     "offline": [
       "domingo",
       "bastiui",
@@ -54,7 +10,8 @@
       "micode",
       "nowtechteam",
       "origatwitch",
-      "firsteam"
+      "firsteam",
+      "thetangerineclub"
     ]
   },
   "youtube": {
@@ -182,44 +139,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Show HN : J'ai créé une petite réplique en direct de l'aéroport international de San Francisco (SFO)",
-        "titleOriginal": "Show HN: I made a tiny live replica of SFO",
-        "url": "https://tinysfo.com/",
-        "source": "tinysfo.com",
-        "score": 178,
-        "comments": 65,
-        "hnUrl": "https://news.ycombinator.com/item?id=50681616",
-        "date": "il y a 2 h"
+        "title": "PocketBase a quitté GitHub",
+        "titleOriginal": "PocketBase has moved off GitHub",
+        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+        "source": "github.com",
+        "score": 233,
+        "comments": 96,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682659",
+        "date": "il y a 5 h"
       },
       {
         "title": "Audible supprime l'option de téléchargement pour les livres audio achetés",
         "titleOriginal": "Audible removes download option for purchased audiobooks",
         "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
         "source": "consumerrights.wiki",
-        "score": 961,
-        "comments": 395,
+        "score": 1193,
+        "comments": 457,
         "hnUrl": "https://news.ycombinator.com/item?id=50676723",
-        "date": "il y a 11 h"
+        "date": "il y a 16 h"
       },
       {
-        "title": "PocketBase a quitté GitHub",
-        "titleOriginal": "PocketBase has moved off GitHub",
-        "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-        "source": "github.com",
-        "score": 29,
-        "comments": 13,
-        "hnUrl": "https://news.ycombinator.com/item?id=50682659",
-        "date": "il y a 1 h"
-      },
-      {
-        "title": "Maladie informatique (2020)",
-        "titleOriginal": "Computer Disease (2020)",
-        "url": "https://blog.adafruit.com/2020/01/13/richard-feynman-on-computer-disease/",
-        "source": "blog.adafruit.com",
-        "score": 172,
-        "comments": 63,
-        "hnUrl": "https://news.ycombinator.com/item?id=50679708",
+        "title": "L'importance de comprendre ce qui se passe, bordel !",
+        "titleOriginal": "The importance of understanding what the fuck is going on",
+        "url": "https://blog.jsbarretto.com/post/understanding",
+        "source": "blog.jsbarretto.com",
+        "score": 180,
+        "comments": 97,
+        "hnUrl": "https://news.ycombinator.com/item?id=50682381",
         "date": "il y a 6 h"
+      },
+      {
+        "title": "À l'attention des clients de Kmart : musique diffusée par le système de sonorisation du magasin",
+        "titleOriginal": "Attention Kmart shoppers – music played over the store PA",
+        "url": "https://www.attentionshoppers.net/",
+        "source": "attentionshoppers.net",
+        "score": 22,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50684400",
+        "date": "il y a 1 h"
       }
     ]
   },
