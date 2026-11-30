@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-11-29T21:05:42.527Z",
+  "updatedAt": "2026-11-30T02:49:36.797Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 4,
-      "feelsLike": 2,
+      "temp": 3,
+      "feelsLike": 1,
       "code": 45,
-      "wind": 1,
-      "humidity": 97
+      "wind": 3,
+      "humidity": 99
     },
     "forecast": [
       {
-        "date": "2026-11-29",
-        "code": 61,
-        "tmax": 4,
-        "tmin": 0
-      },
-      {
         "date": "2026-11-30",
         "code": 51,
-        "tmax": 5,
-        "tmin": 2
+        "tmax": 6,
+        "tmin": 3
       },
       {
         "date": "2026-12-01",
-        "code": 61,
+        "code": 51,
         "tmax": 7,
         "tmin": 2
       },
       {
         "date": "2026-12-02",
+        "code": 61,
+        "tmax": 8,
+        "tmin": 3
+      },
+      {
+        "date": "2026-12-03",
         "code": 61,
         "tmax": 9,
         "tmin": 6
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Pourquoi je ne peux pas vous vendre une boîte de réception e-mail à 1 €",
-        "titleOriginal": "Why I can't sell you a €1 email inbox",
-        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-        "source": "jannis.io",
-        "score": 356,
-        "comments": 163,
-        "hnUrl": "https://news.ycombinator.com/item?id=50690685",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Si vous voulez que le basculement fonctionne bien, utilisez-le souvent",
-        "titleOriginal": "If you want failover to work well, use it often",
-        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-        "source": "bencane.com",
-        "score": 179,
-        "comments": 42,
-        "hnUrl": "https://news.ycombinator.com/item?id=50689816",
-        "date": "il y a 4 h"
-      },
-      {
-        "title": "TrojanMaxxing : élimination en un coup des portes dérobées des VLM grâce à la programmation dans l'espace des poids",
-        "titleOriginal": "TrojanMaxxing: One-shotting VLM backdoors with weight-space programming",
-        "url": "https://arxiv.org/abs/2611.27425",
-        "source": "arxiv.org",
-        "score": 159,
-        "comments": 58,
-        "hnUrl": "https://news.ycombinator.com/item?id=50689903",
+        "title": "Claude et moi avons trouvé une candidate au statut de planète naine",
+        "titleOriginal": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "source": "joshuawolk.com",
+        "score": 162,
+        "comments": 76,
+        "hnUrl": "https://news.ycombinator.com/item?id=50693649",
         "date": "il y a 3 h"
       },
       {
-        "title": "Près de 2 milliards d'identifiants exposés dans une base de données accessible au public",
-        "titleOriginal": "Nearly 2B credentials exposed in a publicly accessible database",
-        "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
-        "source": "expressvpn.com",
-        "score": 120,
-        "comments": 56,
-        "hnUrl": "https://news.ycombinator.com/item?id=50690043",
+        "title": "Adoption du chiffrement post-quantique",
+        "titleOriginal": "Post-Quantum Encryption Adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
+        "source": "radar.cloudflare.com",
+        "score": 99,
+        "comments": 36,
+        "hnUrl": "https://news.ycombinator.com/item?id=50693569",
         "date": "il y a 3 h"
+      },
+      {
+        "title": "La cyanobactérie peut s'adapter à des conditions martiennes simulées",
+        "titleOriginal": "Cyanobacterium can adapt to simulated Martian conditions",
+        "url": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+        "source": "bioengineer.org",
+        "score": 56,
+        "comments": 14,
+        "hnUrl": "https://news.ycombinator.com/item?id=50693623",
+        "date": "il y a 3 h"
+      },
+      {
+        "title": "Anthropic a réalisé une percée majeure dans le domaine de la cryptanalyse théorique",
+        "titleOriginal": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "source": "twitter.com",
+        "score": 248,
+        "comments": 188,
+        "hnUrl": "https://news.ycombinator.com/item?id=50691466",
+        "date": "il y a 6 h"
       }
     ]
   },
