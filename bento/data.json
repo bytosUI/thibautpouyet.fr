@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-11-30T12:49:40.324Z",
+  "updatedAt": "2026-12-01T03:27:33.928Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 5,
-      "feelsLike": 2,
-      "code": 51,
-      "wind": 7,
-      "humidity": 93
+      "temp": 3,
+      "feelsLike": 0,
+      "code": 3,
+      "wind": 8,
+      "humidity": 95
     },
     "forecast": [
       {
-        "date": "2026-11-30",
+        "date": "2026-12-01",
         "code": 51,
         "tmax": 5,
-        "tmin": 3
-      },
-      {
-        "date": "2026-12-01",
-        "code": 61,
-        "tmax": 6,
         "tmin": 2
       },
       {
         "date": "2026-12-02",
         "code": 61,
         "tmax": 7,
-        "tmin": 3
+        "tmin": 2
       },
       {
         "date": "2026-12-03",
         "code": 61,
         "tmax": 8,
         "tmin": 5
+      },
+      {
+        "date": "2026-12-04",
+        "code": 3,
+        "tmax": 5,
+        "tmin": 1
       }
     ]
   },
@@ -52,31 +52,31 @@
   "youtube": {
     "videos": [
       {
-        "title": "ARTHUR : \"BERNARD ARNAULT N'A PAS 150 MILLIARDS SUR SON COMPTE !\"",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "PDVZanhf3kE",
-        "thumbnail": "https://i.ytimg.com/vi/PDVZanhf3kE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PDVZanhf3kE",
-        "publishedAt": "2026-11-30T12:00:34+00:00"
-      },
-      {
-        "title": "Choisir un titre accrocheur (max. 70 caractères)",
+        "title": "OpenAI vs Claude : la bataille des entreprises !",
         "channel": "Silicon Carne 🌶️",
         "channelHandle": "siliconcarnepod",
-        "videoId": "dF-bRQ6WhZs",
-        "thumbnail": "https://i.ytimg.com/vi/dF-bRQ6WhZs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dF-bRQ6WhZs",
-        "publishedAt": "2026-11-30T11:00:23+00:00"
+        "videoId": "PUcnDKgfqas",
+        "thumbnail": "https://i.ytimg.com/vi/PUcnDKgfqas/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=PUcnDKgfqas",
+        "publishedAt": "2026-11-30T17:00:31+00:00"
       },
       {
-        "title": "Un problème : une solution",
+        "title": "ARTHUR A MENTI AUX TÉLÉSPECTATEURS POUR RÉALISER SON PLUS GROS COUP MARKETING !",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "9wTsHohScyQ",
+        "thumbnail": "https://i.ytimg.com/vi/9wTsHohScyQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9wTsHohScyQ",
+        "publishedAt": "2026-11-30T17:00:10+00:00"
+      },
+      {
+        "title": "@AnymeTV détruit notre studio",
         "channel": "Mcfly et Carlito",
         "channelHandle": "LeFatShow",
-        "videoId": "SMx52ly9HRg",
-        "thumbnail": "https://i.ytimg.com/vi/SMx52ly9HRg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=SMx52ly9HRg",
-        "publishedAt": "2026-11-30T09:44:34+00:00"
+        "videoId": "bnp6l7lDipM",
+        "thumbnail": "https://i.ytimg.com/vi/bnp6l7lDipM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bnp6l7lDipM",
+        "publishedAt": "2026-11-30T16:17:38+00:00"
       },
       {
         "title": "Il a connu le bitcoin grâce à une arnaque",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Question à HN : Apple a suspendu mon compte développeur il y a 69 jours et aucun humain ne répond",
-        "titleOriginal": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-        "url": "https://news.ycombinator.com/item?id=50697631",
-        "source": "news.ycombinator.com",
-        "score": 354,
-        "comments": 131,
-        "hnUrl": "https://news.ycombinator.com/item?id=50697631",
-        "date": "il y a 3 h"
+        "title": "Évaluation initiale des conclusions d’Anthropic sur la cryptographie en treillis (CIRG)",
+        "titleOriginal": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+        "url": "https://cirg.org/statements/1/?dedupe",
+        "source": "cirg.org",
+        "score": 367,
+        "comments": 234,
+        "hnUrl": "https://news.ycombinator.com/item?id=50707834",
+        "date": "il y a 4 h"
       },
       {
-        "title": "La règle cachée du sudoku",
-        "titleOriginal": "Sudoku's Hidden Rule",
-        "url": "https://cyrusjavan.com/posts/solving-with-uniqueness/",
-        "source": "cyrusjavan.com",
-        "score": 319,
-        "comments": 143,
-        "hnUrl": "https://news.ycombinator.com/item?id=50695539",
-        "date": "il y a 8 h"
+        "title": "Best Buy va officiellement remettre en vente les supports physiques dans ses magasins",
+        "titleOriginal": "Best Buy will officially sell physical media in stores again",
+        "url": "https://media4k.pages.dev/best-buy-will-officially-sell-physical-media-in-stores-again/",
+        "source": "media4k.pages.dev",
+        "score": 222,
+        "comments": 146,
+        "hnUrl": "https://news.ycombinator.com/item?id=50707866",
+        "date": "il y a 4 h"
       },
       {
-        "title": "Certains signalent que Claude sabote tous les projets/tâches liés au ML",
-        "titleOriginal": "People report Claude sabotages any ML-related projects/tasks",
-        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
-        "source": "reddit.com",
-        "score": 64,
-        "comments": 20,
-        "hnUrl": "https://news.ycombinator.com/item?id=50698797",
-        "date": "il y a 40 min"
+        "title": "Algorithmes quantiques quasi-polynomiaux galactiques pour les réseaux entiers et modulaires [pdf]",
+        "titleOriginal": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+        "url": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+        "source": "github.com",
+        "score": 189,
+        "comments": 80,
+        "hnUrl": "https://news.ycombinator.com/item?id=50707904",
+        "date": "il y a 4 h"
       },
       {
-        "title": "L’état des allocateurs Rust en 2026 : stabilisé",
-        "titleOriginal": "The state of Rust allocators in 2026: stabilised",
-        "url": "https://cetra3.github.io/blog/state-of-allocators-2026-finally-stabilised/",
-        "source": "cetra3.github.io",
-        "score": 136,
-        "comments": 49,
-        "hnUrl": "https://news.ycombinator.com/item?id=50676130",
-        "date": "il y a 2 j"
+        "title": "CrowdGPT – Une IA formée de manière collaborative",
+        "titleOriginal": "CrowdGPT – A Collaboratively Trained AI",
+        "url": "https://www.crowdgpt.net/",
+        "source": "crowdgpt.net",
+        "score": 336,
+        "comments": 129,
+        "hnUrl": "https://news.ycombinator.com/item?id=50705136",
+        "date": "il y a 7 h"
       }
     ]
   },
