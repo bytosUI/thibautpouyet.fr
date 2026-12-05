@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-05T09:41:10.604Z",
+  "updatedAt": "2026-12-05T18:34:40.926Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 3,
-      "feelsLike": 1,
-      "code": 61,
-      "wind": 3,
-      "humidity": 90
+      "temp": 2,
+      "feelsLike": -1,
+      "code": 3,
+      "wind": 8,
+      "humidity": 83
     },
     "forecast": [
       {
         "date": "2026-12-05",
         "code": 61,
-        "tmax": 5,
+        "tmax": 4,
         "tmin": 2
       },
       {
         "date": "2026-12-06",
         "code": 45,
-        "tmax": 5,
-        "tmin": 0
+        "tmax": 4,
+        "tmin": -1
       },
       {
         "date": "2026-12-07",
         "code": 45,
-        "tmax": 4,
-        "tmin": -2
+        "tmax": 3,
+        "tmin": -3
       },
       {
         "date": "2026-12-08",
-        "code": 61,
-        "tmax": 1,
-        "tmin": -3
+        "code": 48,
+        "tmax": 2,
+        "tmin": -2
       }
     ]
   },
@@ -52,13 +52,13 @@
   "youtube": {
     "videos": [
       {
-        "title": "EFFACER LA DETTE EST IMPOSSIBLE ?",
+        "title": "« CE N’EST PAS LA FAUTE DES RICHES, NI DES IMMIGRÉS, NI DE L’EUROPE »",
         "channel": "LEGEND",
         "channelHandle": "legendmedia",
-        "videoId": "1PLT5OHCc7s",
-        "thumbnail": "https://i.ytimg.com/vi/1PLT5OHCc7s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=1PLT5OHCc7s",
-        "publishedAt": "2026-12-05T09:00:33+00:00"
+        "videoId": "gL6VXErHdFU",
+        "thumbnail": "https://i.ytimg.com/vi/gL6VXErHdFU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=gL6VXErHdFU",
+        "publishedAt": "2026-12-05T17:00:07+00:00"
       },
       {
         "title": "On lui vole 80 000 dollars, il les récupère",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
+        "title": "Déclaration conjointe d’Anthropic et d’OpenAI sur les récents progrès en matière de cryptographie",
+        "titleOriginal": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+        "source": "anthropic.com",
+        "score": 201,
+        "comments": 157,
+        "hnUrl": "https://news.ycombinator.com/item?id=50775641",
+        "date": "il y a 1 h"
+      },
+      {
+        "title": "OpenSSH : « Passer le type de clé générée par défaut à ECDSA NISTP384 »",
+        "titleOriginal": "OpenSSH: \"switch default key type generated to ECDSA NISTP384\"",
+        "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8",
+        "source": "github.com",
+        "score": 353,
+        "comments": 157,
+        "hnUrl": "https://news.ycombinator.com/item?id=50772977",
+        "date": "il y a 5 h"
+      },
+      {
+        "title": "Mistral Vibe : l’agent de codage pour les bases de code volumineuses",
+        "titleOriginal": "Mistral Vibe: The coding agent for chonky codebases",
+        "url": "https://mistral.ai/products/vibe/",
+        "source": "mistral.ai",
+        "score": 114,
+        "comments": 39,
+        "hnUrl": "https://news.ycombinator.com/item?id=50774578",
+        "date": "il y a 2 h"
+      },
+      {
         "title": "Google Play Integrity bloque les systèmes d’exploitation alternatifs",
         "titleOriginal": "Google Play Integrity locks out alternative operating systems",
         "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
         "source": "consumerrights.wiki",
-        "score": 137,
-        "comments": 23,
+        "score": 634,
+        "comments": 285,
         "hnUrl": "https://news.ycombinator.com/item?id=50770970",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Mon OpenAI Dot a fait une découverte sans que je lui demande",
-        "titleOriginal": "My OpenAI Dot made a discovery without me asking",
-        "url": "https://echo.ls/dots-cwc/",
-        "source": "echo.ls",
-        "score": 567,
-        "comments": 259,
-        "hnUrl": "https://news.ycombinator.com/item?id=50768834",
-        "date": "il y a 9 h"
-      },
-      {
-        "title": "BetterSPICE est un simulateur de circuits SPICE gratuit et open source",
-        "titleOriginal": "BetterSPICE is a free, open-source SPICE circuit simulator",
-        "url": "https://bspicesim.com/",
-        "source": "bspicesim.com",
-        "score": 94,
-        "comments": 28,
-        "hnUrl": "https://news.ycombinator.com/item?id=50770393",
-        "date": "il y a 4 h"
-      },
-      {
-        "title": "Ce qui n'a pas fonctionné lorsque j'ai activé la PQC pour Git et SSH",
-        "titleOriginal": "What broke when I enabled PQC for Git and SSH",
-        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-        "source": "nordlenord.github.io",
-        "score": 98,
-        "comments": 39,
-        "hnUrl": "https://news.ycombinator.com/item?id=50770294",
-        "date": "il y a 5 h"
+        "date": "il y a 11 h"
       }
     ]
   },
