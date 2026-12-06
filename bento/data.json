@@ -1,30 +1,24 @@
 {
-  "updatedAt": "2026-12-06T17:23:15.697Z",
+  "updatedAt": "2026-12-06T23:30:46.784Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 1,
-      "feelsLike": -2,
-      "code": 2,
-      "wind": 5,
-      "humidity": 86
+      "temp": -1,
+      "feelsLike": -4,
+      "code": 45,
+      "wind": 1,
+      "humidity": 97
     },
     "forecast": [
       {
-        "date": "2026-12-06",
-        "code": 61,
-        "tmax": 2,
-        "tmin": 0
-      },
-      {
         "date": "2026-12-07",
         "code": 45,
-        "tmax": 2,
+        "tmax": 0,
         "tmin": -3
       },
       {
         "date": "2026-12-08",
-        "code": 48,
+        "code": 77,
         "tmax": 0,
         "tmin": -3
       },
@@ -33,11 +27,26 @@
         "code": 80,
         "tmax": 9,
         "tmin": 0
+      },
+      {
+        "date": "2026-12-10",
+        "code": 61,
+        "tmax": 11,
+        "tmin": 5
       }
     ]
   },
   "twitch": {
-    "live": [],
+    "live": [
+      {
+        "user": "thetangerineclub",
+        "displayName": "TheTangerineClub",
+        "game": "Music",
+        "viewers": 134,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d754a14-7a10-443a-a9e3-4e3774d30c71-profile_image-300x300.jpeg",
+        "url": "https://twitch.tv/thetangerineclub"
+      }
+    ],
     "offline": [
       "domingo",
       "bastiui",
@@ -45,8 +54,7 @@
       "micode",
       "nowtechteam",
       "origatwitch",
-      "firsteam",
-      "thetangerineclub"
+      "firsteam"
     ]
   },
   "youtube": {
@@ -174,13 +182,23 @@
   "hackernews": {
     "items": [
       {
-        "title": "Tencent résout 65 problèmes mathématiques non résolus grâce à des modèles à poids ouverts et à des traces",
-        "titleOriginal": "Tencent solves 65 unsolved math problems with open-weight models and traces",
+        "title": "Faire des modèles open source des assistants de recherche fiables pour les mathématiciens",
+        "titleOriginal": "Making open-source models reliable research assistants for mathematicians",
         "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
         "source": "hy.tencent.ai",
-        "score": 275,
-        "comments": 45,
+        "score": 720,
+        "comments": 276,
         "hnUrl": "https://news.ycombinator.com/item?id=50784883",
+        "date": "il y a 7 h"
+      },
+      {
+        "title": "Présentation HN : Présentation de la machine Enigma allemande",
+        "titleOriginal": "Show HN: German Enigma Machine Walkthrough",
+        "url": "https://raemond.com/enigma/",
+        "source": "raemond.com",
+        "score": 53,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50788058",
         "date": "il y a 1 h"
       },
       {
@@ -188,30 +206,20 @@
         "titleOriginal": "Cracking the cryptogram in a Zürich law firm's window",
         "url": "https://www.dogatekin.com/blog/zurich-cryptogram/",
         "source": "dogatekin.com",
-        "score": 66,
-        "comments": 2,
+        "score": 368,
+        "comments": 65,
         "hnUrl": "https://news.ycombinator.com/item?id=50785014",
+        "date": "il y a 7 h"
+      },
+      {
+        "title": "Firmware open source pour les cartes Wi-Fi USB MediaTek MT7601U",
+        "titleOriginal": "Open source firmware for MediaTek MT7601U USB WiFi cards",
+        "url": "https://github.com/matu6968/open-mt7601u-fw",
+        "source": "github.com",
+        "score": 28,
+        "comments": 0,
+        "hnUrl": "https://news.ycombinator.com/item?id=50788025",
         "date": "il y a 1 h"
-      },
-      {
-        "title": "Mt. Gox n’a toujours pas fini de rembourser ses créanciers, 12 ans plus tard",
-        "titleOriginal": "Mt. Gox still hasn't finished paying creditors, 12 years on",
-        "url": "https://blog.everstrike.io/mt-gox-repayment-timeline/",
-        "source": "blog.everstrike.io",
-        "score": 62,
-        "comments": 30,
-        "hnUrl": "https://news.ycombinator.com/item?id=50784058",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Les mauvaises odeurs des interfaces utilisateur de LLM et comment les éviter",
-        "titleOriginal": "LLM UI Smells and How to Avoid Them",
-        "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-        "source": "gist.github.com",
-        "score": 272,
-        "comments": 126,
-        "hnUrl": "https://news.ycombinator.com/item?id=50783703",
-        "date": "il y a 3 h"
       }
     ]
   },
