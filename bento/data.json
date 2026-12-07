@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-07T05:47:58.508Z",
+  "updatedAt": "2026-12-07T18:11:50.415Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": -3,
-      "feelsLike": -6,
-      "code": 3,
-      "wind": 4,
-      "humidity": 93
+      "temp": -2,
+      "feelsLike": -4,
+      "code": 45,
+      "wind": 2,
+      "humidity": 98
     },
     "forecast": [
       {
         "date": "2026-12-07",
-        "code": 48,
+        "code": 77,
         "tmax": -1,
         "tmin": -3
       },
@@ -20,11 +20,11 @@
         "date": "2026-12-08",
         "code": 77,
         "tmax": 0,
-        "tmin": -3
+        "tmin": -2
       },
       {
         "date": "2026-12-09",
-        "code": 61,
+        "code": 80,
         "tmax": 9,
         "tmin": 0
       },
@@ -32,7 +32,7 @@
         "date": "2026-12-10",
         "code": 61,
         "tmax": 11,
-        "tmin": 7
+        "tmin": 9
       }
     ]
   },
@@ -52,16 +52,34 @@
   "youtube": {
     "videos": [
       {
-        "title": "Votre métier remplacé par une IA à quelques euros ?",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "OiC_CDm2gqU",
-        "thumbnail": "https://i.ytimg.com/vi/OiC_CDm2gqU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=OiC_CDm2gqU",
-        "publishedAt": "2026-12-06T17:22:29+00:00"
+        "title": "EMMANUEL MACRON FAIT PARTIE DE LA FAMILLE ROTHSCHILD ?",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "P3JNIY78XKE",
+        "thumbnail": "https://i.ytimg.com/vi/P3JNIY78XKE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=P3JNIY78XKE",
+        "publishedAt": "2026-12-07T18:00:31+00:00"
       },
       {
-        "title": "Je ne m’attendais pas à cette Chine",
+        "title": "Microsoft vire 450 personnes au Kenya",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "lf5-IrfjqD0",
+        "thumbnail": "https://i.ytimg.com/vi/lf5-IrfjqD0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=lf5-IrfjqD0",
+        "publishedAt": "2026-12-07T17:25:37+00:00"
+      },
+      {
+        "title": "Alerte crypto : que nous cache la NSA ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "xg39qX8zqNg",
+        "thumbnail": "https://i.ytimg.com/vi/xg39qX8zqNg/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=xg39qX8zqNg",
+        "publishedAt": "2026-12-07T17:00:05+00:00"
+      },
+      {
+        "title": "Shenzhen, le Dubaï de la Chine ?",
         "channel": "Ramy",
         "channelHandle": "SneakyRamy",
         "videoId": "WH0aCfCv7yU",
@@ -77,24 +95,6 @@
         "thumbnail": "https://i.ytimg.com/vi/PD6mLUFfHMs/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=PD6mLUFfHMs",
         "publishedAt": "2026-12-06T15:25:42+00:00"
-      },
-      {
-        "title": "LE PEN, MÉLENCHON, CÉLINE DION… QUI EST REPTILIEN ET COMMENT LES RECONNAÎTRE ?",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "zn0gAQqlw4U",
-        "thumbnail": "https://i.ytimg.com/vi/zn0gAQqlw4U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=zn0gAQqlw4U",
-        "publishedAt": "2026-12-06T14:00:09+00:00"
-      },
-      {
-        "title": "L’AFTER : Jensen Huang acculé, OpenAI dévisse, Musk sous pression !",
-        "channel": "Silicon Carne 🌶️",
-        "channelHandle": "siliconcarnepod",
-        "videoId": "5GOKA-6R_QM",
-        "thumbnail": "https://i.ytimg.com/vi/5GOKA-6R_QM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=5GOKA-6R_QM",
-        "publishedAt": "2026-12-04T18:15:31+00:00"
       },
       {
         "title": "Il n'y a pas de X dans Expresso !",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Pelican Ride – un pélican ASCII en 3D sur un vélo, rendu en un seul <pre>",
-        "titleOriginal": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
-        "url": "https://chetaslua.github.io/pelican-ride/",
-        "source": "chetaslua.github.io",
-        "score": 214,
-        "comments": 45,
-        "hnUrl": "https://news.ycombinator.com/item?id=50790743",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Preuve Lean anonyme de la résolution des singularités",
-        "titleOriginal": "Anonymous Lean proof of resolution of singularities",
-        "url": "https://www.math.ias.edu/~bhatt/resolutions/index.html",
-        "source": "math.ias.edu",
-        "score": 246,
-        "comments": 115,
-        "hnUrl": "https://news.ycombinator.com/item?id=50790089",
+        "title": "Materia-UI : une bibliothèque de composants d'interface utilisateur de Final Fantasy VII",
+        "titleOriginal": "Materia-UI: A Final Fantasy VII UI component library",
+        "url": "https://www.materia-ui.com/",
+        "source": "materia-ui.com",
+        "score": 505,
+        "comments": 103,
+        "hnUrl": "https://news.ycombinator.com/item?id=50795676",
         "date": "il y a 3 h"
       },
       {
-        "title": "J'ai dépensé 715 $ pour tenter de remporter la prime Pangram en utilisant le corpus LessWrong",
-        "titleOriginal": "I spent $715 trying to claim the Pangram bounty using the LessWrong corpus",
-        "url": "https://www.lesswrong.com/posts/JgPRrqnRHqENDmTCy/i-spent-usd715-trying-to-claim-the-pangram-bounty-using-the",
-        "source": "lesswrong.com",
-        "score": 89,
-        "comments": 46,
-        "hnUrl": "https://news.ycombinator.com/item?id=50790598",
-        "date": "il y a 2 h"
+        "title": "Little Snitch 7 est disponible",
+        "titleOriginal": "Little Snitch 7 is available",
+        "url": "https://www.obdev.at/products/littlesnitch/index.html",
+        "source": "obdev.at",
+        "score": 106,
+        "comments": 67,
+        "hnUrl": "https://news.ycombinator.com/item?id=50797207",
+        "date": "il y a 1 h"
       },
       {
-        "title": "Faire des modèles open source des assistants de recherche fiables pour les mathématiciens",
-        "titleOriginal": "Making open-source models reliable research assistants for mathematicians",
-        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-        "source": "hy.tencent.ai",
-        "score": 838,
-        "comments": 305,
-        "hnUrl": "https://news.ycombinator.com/item?id=50784883",
-        "date": "il y a 13 h"
+        "title": "Panneaux de sortie : une analyse approfondie de l’infrastructure de backhaul des proxys résidentiels",
+        "titleOriginal": "Exit Signs: A Deep Dive into the Backhaul Infrastructure of Residential Proxies",
+        "url": "https://arxiv.org/abs/2612.07426",
+        "source": "arxiv.org",
+        "score": 72,
+        "comments": 24,
+        "hnUrl": "https://news.ycombinator.com/item?id=50797112",
+        "date": "il y a 1 h"
+      },
+      {
+        "title": "GitHub a besoin de primitives de modération collective",
+        "titleOriginal": "GitHub needs collective moderation primitives",
+        "url": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
+        "source": "blog.yossarian.net",
+        "score": 55,
+        "comments": 8,
+        "hnUrl": "https://news.ycombinator.com/item?id=50797440",
+        "date": "il y a 1 h"
       }
     ]
   },
