@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-08T06:11:03.219Z",
+  "updatedAt": "2026-12-08T18:54:20.739Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": -2,
-      "feelsLike": -5,
-      "code": 66,
-      "wind": 4,
-      "humidity": 94
+      "temp": -1,
+      "feelsLike": -4,
+      "code": 3,
+      "wind": 8,
+      "humidity": 93
     },
     "forecast": [
       {
         "date": "2026-12-08",
         "code": 77,
-        "tmax": 0,
+        "tmax": -1,
         "tmin": -2
       },
       {
         "date": "2026-12-09",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 0
+        "code": 66,
+        "tmax": 8,
+        "tmin": -1
       },
       {
         "date": "2026-12-10",
         "code": 80,
         "tmax": 10,
-        "tmin": 9
+        "tmin": 8
       },
       {
         "date": "2026-12-11",
         "code": 61,
         "tmax": 9,
-        "tmin": 3
+        "tmin": 4
       }
     ]
   },
@@ -52,34 +52,43 @@
   "youtube": {
     "videos": [
       {
-        "title": "J’ai levé 30 millions de dollars, tout seul !",
-        "channel": "Silicon Carne 🌶️",
-        "channelHandle": "siliconcarnepod",
-        "videoId": "Phy4s28cSqA",
-        "thumbnail": "https://i.ytimg.com/vi/Phy4s28cSqA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=Phy4s28cSqA",
-        "publishedAt": "2026-12-07T20:30:38+00:00"
-      },
-      {
-        "title": "EMMANUEL MACRON FAIT PARTIE DE LA FAMILLE ROTHSCHILD ?",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "P3JNIY78XKE",
-        "thumbnail": "https://i.ytimg.com/vi/P3JNIY78XKE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=P3JNIY78XKE",
-        "publishedAt": "2026-12-07T18:00:31+00:00"
-      },
-      {
-        "title": "Microsoft vire 450 personnes au Kenya",
+        "title": "On m'annonce la fin de mon business toutes les semaines",
         "channel": "Darons du Biz",
         "channelHandle": "DaronsduBiz",
-        "videoId": "lf5-IrfjqD0",
-        "thumbnail": "https://i.ytimg.com/vi/lf5-IrfjqD0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=lf5-IrfjqD0",
-        "publishedAt": "2026-12-07T17:25:37+00:00"
+        "videoId": "oipHdgqQm-U",
+        "thumbnail": "https://i.ytimg.com/vi/oipHdgqQm-U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=oipHdgqQm-U",
+        "publishedAt": "2026-12-08T17:00:37+00:00"
       },
       {
-        "title": "J’ai passé 2 jours dans la ville du futur en Chine",
+        "title": "CE QU'IL NE FAUT JAMAIS DIRE À UNE MÈRE QUI A PERDU SON ENFANT",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "9Fu3GA2yqzE",
+        "thumbnail": "https://i.ytimg.com/vi/9Fu3GA2yqzE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=9Fu3GA2yqzE",
+        "publishedAt": "2026-12-08T17:00:13+00:00"
+      },
+      {
+        "title": "Maths vs IA : La fin d'une ère pour les chercheurs ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "0rFFnFyebJ0",
+        "thumbnail": "https://i.ytimg.com/vi/0rFFnFyebJ0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0rFFnFyebJ0",
+        "publishedAt": "2026-12-08T17:00:10+00:00"
+      },
+      {
+        "title": "36h pour nous attraper : une épopée mémorable ! (la séquence des pêcheurs est légendaire)",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "FcqYOBJrV7w",
+        "thumbnail": "https://i.ytimg.com/vi/FcqYOBJrV7w/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=FcqYOBJrV7w",
+        "publishedAt": "2026-12-08T16:23:07+00:00"
+      },
+      {
+        "title": "J’ai passé 48H dans la ville du futur en Chine",
         "channel": "Ramy",
         "channelHandle": "SneakyRamy",
         "videoId": "WH0aCfCv7yU",
@@ -95,15 +104,6 @@
         "thumbnail": "https://i.ytimg.com/vi/PD6mLUFfHMs/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=PD6mLUFfHMs",
         "publishedAt": "2026-12-06T15:25:42+00:00"
-      },
-      {
-        "title": "Il n'y a pas de X dans Expresso !",
-        "channel": "Mcfly et Carlito",
-        "channelHandle": "LeFatShow",
-        "videoId": "W0Ax92dZAzI",
-        "thumbnail": "https://i.ytimg.com/vi/W0Ax92dZAzI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=W0Ax92dZAzI",
-        "publishedAt": "2026-12-04T17:42:57+00:00"
       },
       {
         "title": "Je fais un énorme trou dans ma maison avant l'hiver #32",
@@ -174,43 +174,43 @@
   "hackernews": {
     "items": [
       {
-        "title": "PDG d'Allstate : la panne informatique généralisée était « nécessaire » et a été provoquée « intentionnellement »",
-        "titleOriginal": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
-        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
-        "source": "techcrunch.com",
-        "score": 170,
-        "comments": 85,
-        "hnUrl": "https://news.ycombinator.com/item?id=50803268",
-        "date": "il y a 4 h"
+        "title": "Nano Banana 3",
+        "titleOriginal": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "source": "blog.google",
+        "score": 365,
+        "comments": 192,
+        "hnUrl": "https://news.ycombinator.com/item?id=50810966",
+        "date": "il y a 1 h"
       },
       {
-        "title": "Les utilisateurs non privilégiés peuvent détourner les ports TCP sur les noyaux Linux depuis la version 4.11",
-        "titleOriginal": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
-        "source": "openwall.com",
-        "score": 524,
-        "comments": 120,
-        "hnUrl": "https://news.ycombinator.com/item?id=50800677",
-        "date": "il y a 9 h"
+        "title": "Les sénateurs présents à l'audition de Jensen Huang ont reçu 1,2 million de dollars de dons liés à Anthropic",
+        "titleOriginal": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+        "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+        "source": "inkl.com",
+        "score": 237,
+        "comments": 74,
+        "hnUrl": "https://news.ycombinator.com/item?id=50812001",
+        "date": "il y a 44 min"
       },
       {
-        "title": "Merci HN : six ans de mathématiques",
-        "titleOriginal": "Thank You HN: Six Years of Mathematics",
-        "url": "https://news.ycombinator.com/item?id=50798828",
-        "source": "news.ycombinator.com",
-        "score": 835,
-        "comments": 90,
-        "hnUrl": "https://news.ycombinator.com/item?id=50798828",
-        "date": "il y a 11 h"
+        "title": "Mise à jour de sécurité concernant les systèmes CI de HashiCorp",
+        "titleOriginal": "Security Update Regarding HashiCorp CI Systems",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "source": "discuss.hashicorp.com",
+        "score": 680,
+        "comments": 268,
+        "hnUrl": "https://news.ycombinator.com/item?id=50807594",
+        "date": "il y a 5 h"
       },
       {
-        "title": "Découverte d'une vulnérabilité zero-day RCE dans le codec vidéo personnalisé de Zoom",
-        "titleOriginal": "Finding a zero-day RCE in Zoom's custom video codec",
-        "url": "https://mrbruh.com/zoom/",
-        "source": "mrbruh.com",
-        "score": 118,
-        "comments": 11,
-        "hnUrl": "https://news.ycombinator.com/item?id=50803168",
+        "title": "À propos de la conférence de Donald Knuth « Claude et l'art de la programmation informatique »",
+        "titleOriginal": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "source": "lesswrong.com",
+        "score": 364,
+        "comments": 258,
+        "hnUrl": "https://news.ycombinator.com/item?id=50809071",
         "date": "il y a 4 h"
       }
     ]
