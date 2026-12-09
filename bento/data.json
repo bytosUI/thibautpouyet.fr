@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-08T18:54:20.739Z",
+  "updatedAt": "2026-12-09T03:58:57.990Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": -1,
-      "feelsLike": -4,
+      "temp": 0,
+      "feelsLike": -3,
       "code": 3,
-      "wind": 8,
-      "humidity": 93
+      "wind": 9,
+      "humidity": 97
     },
     "forecast": [
       {
-        "date": "2026-12-08",
-        "code": 77,
-        "tmax": -1,
-        "tmin": -2
-      },
-      {
         "date": "2026-12-09",
         "code": 66,
-        "tmax": 8,
-        "tmin": -1
+        "tmax": 9,
+        "tmin": 0
       },
       {
         "date": "2026-12-10",
         "code": 80,
-        "tmax": 10,
+        "tmax": 11,
         "tmin": 8
       },
       {
         "date": "2026-12-11",
         "code": 61,
         "tmax": 9,
-        "tmin": 4
+        "tmin": 2
+      },
+      {
+        "date": "2026-12-12",
+        "code": 61,
+        "tmax": 8,
+        "tmin": 0
       }
     ]
   },
@@ -52,6 +52,15 @@
   "youtube": {
     "videos": [
       {
+        "title": "DAVID LISNARD : LA SURPRISE DE 2027 ? SES CONFIDENCES LES PLUS INTIMES, SES DRAMES ET SES PEURS",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "QewzTTc-VPQ",
+        "thumbnail": "https://i.ytimg.com/vi/QewzTTc-VPQ/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=QewzTTc-VPQ",
+        "publishedAt": "2026-12-08T22:09:42+00:00"
+      },
+      {
         "title": "On m'annonce la fin de mon business toutes les semaines",
         "channel": "Darons du Biz",
         "channelHandle": "DaronsduBiz",
@@ -59,15 +68,6 @@
         "thumbnail": "https://i.ytimg.com/vi/oipHdgqQm-U/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=oipHdgqQm-U",
         "publishedAt": "2026-12-08T17:00:37+00:00"
-      },
-      {
-        "title": "CE QU'IL NE FAUT JAMAIS DIRE À UNE MÈRE QUI A PERDU SON ENFANT",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "9Fu3GA2yqzE",
-        "thumbnail": "https://i.ytimg.com/vi/9Fu3GA2yqzE/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=9Fu3GA2yqzE",
-        "publishedAt": "2026-12-08T17:00:13+00:00"
       },
       {
         "title": "Maths vs IA : La fin d'une ère pour les chercheurs ?",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Nano Banana 3",
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "titleOriginal": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
+        "source": "github.com",
+        "score": 29,
+        "comments": 6,
+        "hnUrl": "https://news.ycombinator.com/item?id=50818064",
+        "date": "il y a 28 min"
+      },
+      {
+        "title": "Nano Banana 3",
         "titleOriginal": "Nano Banana 3",
         "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
         "source": "blog.google",
-        "score": 365,
-        "comments": 192,
+        "score": 905,
+        "comments": 457,
         "hnUrl": "https://news.ycombinator.com/item?id=50810966",
-        "date": "il y a 1 h"
+        "date": "il y a 10 h"
       },
       {
-        "title": "Les sénateurs présents à l'audition de Jensen Huang ont reçu 1,2 million de dollars de dons liés à Anthropic",
-        "titleOriginal": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-        "url": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
-        "source": "inkl.com",
-        "score": 237,
-        "comments": 74,
-        "hnUrl": "https://news.ycombinator.com/item?id=50812001",
-        "date": "il y a 44 min"
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "titleOriginal": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
+        "source": "web.eecs.umich.edu",
+        "score": 252,
+        "comments": 90,
+        "hnUrl": "https://news.ycombinator.com/item?id=50813672",
+        "date": "il y a 8 h"
       },
       {
-        "title": "Mise à jour de sécurité concernant les systèmes CI de HashiCorp",
-        "titleOriginal": "Security Update Regarding HashiCorp CI Systems",
-        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
-        "source": "discuss.hashicorp.com",
-        "score": 680,
-        "comments": 268,
-        "hnUrl": "https://news.ycombinator.com/item?id=50807594",
-        "date": "il y a 5 h"
-      },
-      {
-        "title": "À propos de la conférence de Donald Knuth « Claude et l'art de la programmation informatique »",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "titleOriginal": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
         "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
         "source": "lesswrong.com",
-        "score": 364,
-        "comments": 258,
+        "score": 726,
+        "comments": 505,
         "hnUrl": "https://news.ycombinator.com/item?id=50809071",
-        "date": "il y a 4 h"
+        "date": "il y a 13 h"
       }
     ]
   },
