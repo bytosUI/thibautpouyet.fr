@@ -1,25 +1,19 @@
 {
-  "updatedAt": "2026-12-09T17:44:17.684Z",
+  "updatedAt": "2026-12-10T07:17:18.679Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 9,
-      "feelsLike": 7,
-      "code": 3,
-      "wind": 10,
-      "humidity": 96
+      "temp": 10,
+      "feelsLike": 8,
+      "code": 61,
+      "wind": 12,
+      "humidity": 95
     },
     "forecast": [
       {
-        "date": "2026-12-09",
-        "code": 66,
-        "tmax": 9,
-        "tmin": 0
-      },
-      {
         "date": "2026-12-10",
         "code": 80,
-        "tmax": 11,
+        "tmax": 10,
         "tmin": 9
       },
       {
@@ -31,34 +25,33 @@
       {
         "date": "2026-12-12",
         "code": 61,
-        "tmax": 6,
-        "tmin": -1
+        "tmax": 5,
+        "tmin": 0
+      },
+      {
+        "date": "2026-12-13",
+        "code": 61,
+        "tmax": 10,
+        "tmin": 4
       }
     ]
   },
   "twitch": {
     "live": [
       {
-        "user": "domingo",
-        "displayName": "Domingo",
-        "game": "Click the Button",
-        "viewers": 4733,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
-        "url": "https://twitch.tv/domingo"
-      },
-      {
-        "user": "bastiui",
-        "displayName": "BastiUi",
+        "user": "nowtechteam",
+        "displayName": "NowtechTeam",
         "game": "Just Chatting",
-        "viewers": 1733,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/c39caf89-a53b-4671-92c5-d002b6f4a29e-profile_image-300x300.png",
-        "url": "https://twitch.tv/bastiui"
+        "viewers": 364,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/e976d22c-1ecc-4920-995e-fb8355464430-profile_image-300x300.png",
+        "url": "https://twitch.tv/nowtechteam"
       }
     ],
     "offline": [
+      "domingo",
+      "bastiui",
       "hardisk",
       "micode",
-      "nowtechteam",
       "origatwitch",
       "firsteam",
       "thetangerineclub"
@@ -67,6 +60,15 @@
   "youtube": {
     "videos": [
       {
+        "title": "INSIDERS - Y Combinator : \"Pourquoi ils me refusent ?\"",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "8SpR7Oqvl6s",
+        "thumbnail": "https://i.ytimg.com/vi/8SpR7Oqvl6s/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=8SpR7Oqvl6s",
+        "publishedAt": "2026-12-09T18:00:14+00:00"
+      },
+      {
         "title": "Tu maîtrises Claude ? Montre-moi ton écran",
         "channel": "Darons du Biz",
         "channelHandle": "DaronsduBiz",
@@ -74,15 +76,6 @@
         "thumbnail": "https://i.ytimg.com/vi/N742aFK6pCA/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=N742aFK6pCA",
         "publishedAt": "2026-12-09T17:00:31+00:00"
-      },
-      {
-        "title": "INSIDERS #4 : La Silicon Valley, la fabrique des géants de demain !",
-        "channel": "Silicon Carne 🌶️",
-        "channelHandle": "siliconcarnepod",
-        "videoId": "g-Q29MjfSzI",
-        "thumbnail": "https://i.ytimg.com/vi/g-Q29MjfSzI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=g-Q29MjfSzI",
-        "publishedAt": "2026-12-09T17:00:07+00:00"
       },
       {
         "title": "MARIAGE AVEC UNE PERSONNE SOUS OQTF, IL DÉNONCE L'ABSURDITÉ DU SYSTÈME !",
@@ -189,44 +182,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Theta. Le premier modèle de fondation des réseaux de neurones",
-        "titleOriginal": "Theta. The first foundation model of neural networks",
-        "url": "https://weightspacelabs.ai/theta/",
-        "source": "weightspacelabs.ai",
-        "score": 238,
-        "comments": 101,
-        "hnUrl": "https://news.ycombinator.com/item?id=50823377",
+        "title": "Exécutez iOS 27 en tant qu'application sur Android",
+        "titleOriginal": "Run iOS 27 as an App on Android",
+        "url": "https://github.com/tiann/iDroid",
+        "source": "github.com",
+        "score": 111,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=50833569",
         "date": "il y a 2 h"
       },
       {
-        "title": "Pourquoi prenons-nous les dirigeants de l'IA au sérieux ?",
-        "titleOriginal": "Why are we taking AI executives seriously?",
-        "url": "https://news.ycombinator.com/item?id=50822944",
-        "source": "news.ycombinator.com",
-        "score": 549,
-        "comments": 441,
-        "hnUrl": "https://news.ycombinator.com/item?id=50822944",
-        "date": "il y a 3 h"
+        "title": "Internet a besoin de nouveaux verrous. Ne laissez pas la NSA les choisir",
+        "titleOriginal": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
+        "source": "soghoian.net",
+        "score": 966,
+        "comments": 379,
+        "hnUrl": "https://news.ycombinator.com/item?id=50826306",
+        "date": "il y a 13 h"
       },
       {
-        "title": "Anneal : vérification formelle des programmes Rust dans Lean 4",
-        "titleOriginal": "Anneal – Formal verification for Rust programs in Lean 4",
-        "url": "https://github.com/google/anneal",
+        "title": "Le modèle de cerveau universel de Meta : un encodeur pour cinq dispositifs cérébraux, 113 000 heures",
+        "titleOriginal": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "url": "https://github.com/facebookresearch/universal-brain",
         "source": "github.com",
-        "score": 651,
-        "comments": 191,
-        "hnUrl": "https://news.ycombinator.com/item?id=50818064",
-        "date": "il y a 14 h"
+        "score": 183,
+        "comments": 101,
+        "hnUrl": "https://news.ycombinator.com/item?id=50832741",
+        "date": "il y a 4 h"
       },
       {
-        "title": "Kodak relance le microfilm pour la conservation à long terme des documents",
-        "titleOriginal": "Kodak Revives Microfilm for Long-Term Records Preservation",
-        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
-        "source": "kodak.com",
-        "score": 395,
-        "comments": 178,
-        "hnUrl": "https://news.ycombinator.com/item?id=50818663",
-        "date": "il y a 12 h"
+        "title": "Survivre à l'apocalypse de la RAM : swap, zram et zswap sous Linux",
+        "titleOriginal": "Surviving the RAMpocalypse: swap, zram and zswap on Linux",
+        "url": "https://blog.bosscher.ch/posts/linux_memory_hierarchy/",
+        "source": "blog.bosscher.ch",
+        "score": 92,
+        "comments": 15,
+        "hnUrl": "https://news.ycombinator.com/item?id=50807851",
+        "date": "hier"
       }
     ]
   },
