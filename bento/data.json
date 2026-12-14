@@ -1,26 +1,20 @@
 {
-  "updatedAt": "2026-12-13T11:17:04.961Z",
+  "updatedAt": "2026-12-14T02:34:47.265Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 12,
-      "feelsLike": 9,
+      "temp": 6,
+      "feelsLike": 4,
       "code": 3,
-      "wind": 17,
-      "humidity": 81
+      "wind": 7,
+      "humidity": 93
     },
     "forecast": [
       {
-        "date": "2026-12-13",
-        "code": 61,
-        "tmax": 12,
-        "tmin": 5
-      },
-      {
         "date": "2026-12-14",
-        "code": 45,
-        "tmax": 8,
-        "tmin": 3
+        "code": 3,
+        "tmax": 9,
+        "tmin": 5
       },
       {
         "date": "2026-12-15",
@@ -31,8 +25,14 @@
       {
         "date": "2026-12-16",
         "code": 3,
+        "tmax": 8,
+        "tmin": 4
+      },
+      {
+        "date": "2026-12-17",
+        "code": 61,
         "tmax": 9,
-        "tmin": 5
+        "tmin": 3
       }
     ]
   },
@@ -41,8 +41,8 @@
       {
         "user": "domingo",
         "displayName": "Domingo",
-        "game": "League of Legends",
-        "viewers": 11255,
+        "game": "Just Chatting",
+        "viewers": 1650,
         "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
         "url": "https://twitch.tv/domingo"
       }
@@ -60,6 +60,42 @@
   "youtube": {
     "videos": [
       {
+        "title": "ILS SE TORTURENT POUR LE PLAISIR AVEC DES OBJETS DU QUOTIDIEN",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "Gwha_7rdmjY",
+        "thumbnail": "https://i.ytimg.com/vi/Gwha_7rdmjY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=Gwha_7rdmjY",
+        "publishedAt": "2026-12-13T17:00:13+00:00"
+      },
+      {
+        "title": "À Dubaï, avoir l'air riche compte plus qu'être riche ?",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "EMHH5ENzaUM",
+        "thumbnail": "https://i.ytimg.com/vi/EMHH5ENzaUM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=EMHH5ENzaUM",
+        "publishedAt": "2026-12-13T17:00:12+00:00"
+      },
+      {
+        "title": "On apporte un bain nordique dans ma maison perdue dans les bois",
+        "channel": "17h17",
+        "channelHandle": "17heures17",
+        "videoId": "bvBEkkORcAo",
+        "thumbnail": "https://i.ytimg.com/vi/bvBEkkORcAo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bvBEkkORcAo",
+        "publishedAt": "2026-12-13T16:17:35+00:00"
+      },
+      {
+        "title": "TOUTES NOS DERNIÈRES AVANCÉES SUR CE PROJET HORS NORME",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "qcXiQYLXJag",
+        "thumbnail": "https://i.ytimg.com/vi/qcXiQYLXJag/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qcXiQYLXJag",
+        "publishedAt": "2026-12-13T14:37:13+00:00"
+      },
+      {
         "title": "INSIDERS - Y Combinator, un complot pour décider du futur ?",
         "channel": "Silicon Carne 🌶️",
         "channelHandle": "siliconcarnepod",
@@ -67,24 +103,6 @@
         "thumbnail": "https://i.ytimg.com/vi/fzKIlqq9Mi4/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=fzKIlqq9Mi4",
         "publishedAt": "2026-12-13T10:00:39+00:00"
-      },
-      {
-        "title": "UN COUPLE SADOMASOCHISTE 24H/24 : ELLE L’APPELLE MAÎTRE ET DORT DANS UN PANIER POUR CHIEN",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "8r2QtK6NkFg",
-        "thumbnail": "https://i.ytimg.com/vi/8r2QtK6NkFg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=8r2QtK6NkFg",
-        "publishedAt": "2026-12-13T10:00:08+00:00"
-      },
-      {
-        "title": "L'IA te fait gagner une journée : à qui profite-t-elle ?",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "TeIlfYnDdDk",
-        "thumbnail": "https://i.ytimg.com/vi/TeIlfYnDdDk/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=TeIlfYnDdDk",
-        "publishedAt": "2026-12-13T09:00:09+00:00"
       },
       {
         "title": "Rénovation complète du salon après 50 ans sans travaux",
@@ -121,24 +139,6 @@
         "thumbnail": "https://i.ytimg.com/vi/PD6mLUFfHMs/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=PD6mLUFfHMs",
         "publishedAt": "2026-12-06T15:25:42+00:00"
-      },
-      {
-        "title": "Je fais un énorme trou dans ma maison avant l'hiver #32",
-        "channel": "17h17",
-        "channelHandle": "17heures17",
-        "videoId": "cnlmbTe_1B0",
-        "thumbnail": "https://i.ytimg.com/vi/cnlmbTe_1B0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=cnlmbTe_1B0",
-        "publishedAt": "2026-11-29T16:17:34+00:00"
-      },
-      {
-        "title": "ON DOIT ABSOLUMENT VOUS MONTRER ÇA",
-        "channel": "Rachel & Emilien - Rénovation",
-        "channelHandle": "racheletemilien",
-        "videoId": "yxvcGNW7qjg",
-        "thumbnail": "https://i.ytimg.com/vi/yxvcGNW7qjg/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=yxvcGNW7qjg",
-        "publishedAt": "2026-11-15T11:36:34+00:00"
       }
     ]
   },
@@ -182,44 +182,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "C et C++ sûrs en mémoire, vérifiés au moment de la compilation",
-        "titleOriginal": "Memory safe C and C++, checked at compile time",
-        "url": "https://safe-c-project.github.io/",
-        "source": "safe-c-project.github.io",
-        "score": 173,
-        "comments": 82,
-        "hnUrl": "https://news.ycombinator.com/item?id=50873078",
-        "date": "il y a 5 h"
+        "title": "CVE-2026-146431 : la fuite de temps Dropbear SSH permet l’extraction de la clé privée ECDSA",
+        "titleOriginal": "CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key",
+        "url": "https://nvd.nist.gov/vuln/detail/cve-2026-146431",
+        "source": "nvd.nist.gov",
+        "score": 104,
+        "comments": 21,
+        "hnUrl": "https://news.ycombinator.com/item?id=50883369",
+        "date": "il y a 2 h"
       },
       {
-        "title": "Demandez à HN : À propos de quoi êtes-vous optimiste ?",
-        "titleOriginal": "Ask HN: What are you optimistic about?",
-        "url": "https://news.ycombinator.com/item?id=50872798",
-        "source": "news.ycombinator.com",
-        "score": 143,
-        "comments": 294,
-        "hnUrl": "https://news.ycombinator.com/item?id=50872798",
-        "date": "il y a 7 h"
+        "title": "Pourquoi je quitte Canonical",
+        "titleOriginal": "Why I Am Leaving Canonical",
+        "url": "https://vurt.org/articles/leaving-canonical/",
+        "source": "vurt.org",
+        "score": 159,
+        "comments": 33,
+        "hnUrl": "https://news.ycombinator.com/item?id=50882876",
+        "date": "il y a 3 h"
       },
       {
-        "title": "Ace Music V1 Flash : Texte local en poids ouvert pour la chanson",
-        "titleOriginal": "Ace Music V1 Flash: Local open weight text to song",
-        "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-        "source": "github.com",
-        "score": 25,
-        "comments": 20,
-        "hnUrl": "https://news.ycombinator.com/item?id=50874344",
+        "title": "Linux pour les Mac M4 avec Vulkan 1.4 ; lancement imminent des M5 ; sortie de Gravity Linux",
+        "titleOriginal": "Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release",
+        "url": "https://gravitylinux.org/blog/m4-release/",
+        "source": "gravitylinux.org",
+        "score": 385,
+        "comments": 176,
+        "hnUrl": "https://news.ycombinator.com/item?id=50880229",
+        "date": "il y a 6 h"
+      },
+      {
+        "title": "À 17 ans, Hannah Cairo a résolu un grand mystère mathématique",
+        "titleOriginal": "At 17, Hannah Cairo Solved a Major Math Mystery",
+        "url": "https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/",
+        "source": "quantamagazine.org",
+        "score": 15,
+        "comments": 2,
+        "hnUrl": "https://news.ycombinator.com/item?id=50883757",
         "date": "il y a 1 h"
-      },
-      {
-        "title": "J’ai trouvé des images réutilisées dans des articles sur la maladie d’Alzheimer",
-        "titleOriginal": "I found re-used images in Alzheimer's papers",
-        "url": "https://science.caseyhandmer.com/alzheimers/",
-        "source": "science.caseyhandmer.com",
-        "score": 548,
-        "comments": 250,
-        "hnUrl": "https://news.ycombinator.com/item?id=50870018",
-        "date": "il y a 13 h"
       }
     ]
   },
