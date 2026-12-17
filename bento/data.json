@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-16T18:11:11.688Z",
+  "updatedAt": "2026-12-17T00:27:12.603Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 7,
-      "feelsLike": 4,
-      "code": 0,
+      "temp": 5,
+      "feelsLike": 3,
+      "code": 3,
       "wind": 8,
-      "humidity": 85
+      "humidity": 88
     },
     "forecast": [
       {
-        "date": "2026-12-16",
-        "code": 3,
-        "tmax": 11,
+        "date": "2026-12-17",
+        "code": 61,
+        "tmax": 10,
         "tmin": 5
       },
       {
-        "date": "2026-12-17",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 6
+        "date": "2026-12-18",
+        "code": 80,
+        "tmax": 11,
+        "tmin": 7
       },
       {
-        "date": "2026-12-18",
+        "date": "2026-12-19",
         "code": 80,
         "tmax": 12,
         "tmin": 7
       },
       {
-        "date": "2026-12-19",
+        "date": "2026-12-20",
         "code": 61,
-        "tmax": 12,
-        "tmin": 7
+        "tmax": 10,
+        "tmin": 8
       }
     ]
   },
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Gemini Titanium",
-        "titleOriginal": "Gemini Titanium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+        "title": "The end of Anna's Archive",
+        "titleOriginal": "The end of Anna's Archive",
+        "url": "https://annas-archive.gl/",
+        "source": "annas-archive.gl",
+        "score": 2136,
+        "comments": 489,
+        "hnUrl": "https://news.ycombinator.com/item?id=50924202",
+        "date": "il y a 5 h"
+      },
+      {
+        "title": "Own Your Phone Initiative",
+        "titleOriginal": "Own Your Phone Initiative",
+        "url": "https://www.ownyourphone.org/",
+        "source": "ownyourphone.org",
+        "score": 616,
+        "comments": 202,
+        "hnUrl": "https://news.ycombinator.com/item?id=50925154",
+        "date": "il y a 4 h"
+      },
+      {
+        "title": "I don't want your goddamn Claude output",
+        "titleOriginal": "I don't want your goddamn Claude output",
+        "url": "https://news.ycombinator.com/item?id=50927814",
+        "source": "news.ycombinator.com",
+        "score": 349,
+        "comments": 122,
+        "hnUrl": "https://news.ycombinator.com/item?id=50927814",
+        "date": "il y a 58 min"
+      },
+      {
+        "title": "Gemini Live 1 and Gemini Live Duplex 1",
+        "titleOriginal": "Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
         "source": "blog.google",
-        "score": 333,
-        "comments": 163,
-        "hnUrl": "https://news.ycombinator.com/item?id=50921547",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Micron et Apple élargissent leur partenariat avec des mémoires fabriquées aux États-Unis",
-        "titleOriginal": "Micron and Apple expand partnership with American-made memory",
-        "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
-        "source": "apple.com",
-        "score": 231,
-        "comments": 87,
-        "hnUrl": "https://news.ycombinator.com/item?id=50920167",
-        "date": "il y a 3 h"
-      },
-      {
-        "title": "Allstate a été attaquée presque en permanence par des outils d’IA",
-        "titleOriginal": "Allstate has been attacked almost continuously by AI tools",
-        "url": "https://www.allstate.com/serviceupdate",
-        "source": "allstate.com",
-        "score": 171,
-        "comments": 108,
-        "hnUrl": "https://news.ycombinator.com/item?id=50921788",
-        "date": "il y a 1 h"
-      },
-      {
-        "title": "Opensky – Alternative open source à OpenAI Skydive",
-        "titleOriginal": "Opensky – Open-source alternative to OpenAI Skydive",
-        "url": "https://github.com/saadkamal/opensky",
-        "source": "github.com",
-        "score": 192,
-        "comments": 59,
-        "hnUrl": "https://news.ycombinator.com/item?id=50920909",
-        "date": "il y a 2 h"
+        "score": 211,
+        "comments": 86,
+        "hnUrl": "https://news.ycombinator.com/item?id=50925298",
+        "date": "il y a 4 h"
       }
     ]
   },
