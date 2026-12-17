@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T13:36:29.593Z",
+  "updatedAt": "2026-12-17T18:47:42.063Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 11,
-      "feelsLike": 9,
-      "code": 3,
-      "wind": 9,
-      "humidity": 83
+      "temp": 9,
+      "feelsLike": 8,
+      "code": 61,
+      "wind": 8,
+      "humidity": 91
     },
     "forecast": [
       {
         "date": "2026-12-17",
         "code": 61,
-        "tmax": 11,
+        "tmax": 10,
         "tmin": 5
       },
       {
@@ -24,22 +24,30 @@
       },
       {
         "date": "2026-12-19",
-        "code": 80,
-        "tmax": 12,
+        "code": 61,
+        "tmax": 13,
         "tmin": 7
       },
       {
         "date": "2026-12-20",
-        "code": 3,
+        "code": 80,
         "tmax": 10,
         "tmin": 7
       }
     ]
   },
   "twitch": {
-    "live": [],
+    "live": [
+      {
+        "user": "domingo",
+        "displayName": "Domingo",
+        "game": "Just Chatting",
+        "viewers": 3069,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
+        "url": "https://twitch.tv/domingo"
+      }
+    ],
     "offline": [
-      "domingo",
       "bastiui",
       "hardisk",
       "micode",
@@ -52,40 +60,40 @@
   "youtube": {
     "videos": [
       {
-        "title": "ILS DEMANDENT À MACRON DE NE PLUS AVOIR À PAYER D'IMPÔTS !",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "I-V9X6Gd_2U",
-        "thumbnail": "https://i.ytimg.com/vi/I-V9X6Gd_2U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=I-V9X6Gd_2U",
-        "publishedAt": "2026-12-17T13:00:16+00:00"
-      },
-      {
-        "title": "@Emilien2345 se sent vieillir",
-        "channel": "Mcfly et Carlito",
-        "channelHandle": "LeFatShow",
-        "videoId": "HLJFVsUgfGI",
-        "thumbnail": "https://i.ytimg.com/vi/HLJFVsUgfGI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HLJFVsUgfGI",
-        "publishedAt": "2026-12-17T09:09:21+00:00"
-      },
-      {
-        "title": "Je ne voulais pas que mes parents paient mes études",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "tUY8gL2__Rw",
-        "thumbnail": "https://i.ytimg.com/vi/tUY8gL2__Rw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tUY8gL2__Rw",
-        "publishedAt": "2026-12-17T09:00:29+00:00"
-      },
-      {
-        "title": "INSIDERS #5 : L’intelligence artificielle représente-t-elle un danger pour l’humanité ?",
+        "title": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
         "channel": "Silicon Carne 🌶️",
         "channelHandle": "siliconcarnepod",
-        "videoId": "hX4KUNTl9gY",
-        "thumbnail": "https://i.ytimg.com/vi/hX4KUNTl9gY/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=hX4KUNTl9gY",
-        "publishedAt": "2026-12-16T17:00:07+00:00"
+        "videoId": "2FfttzZjwPo",
+        "thumbnail": "https://i.ytimg.com/vi/2FfttzZjwPo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=2FfttzZjwPo",
+        "publishedAt": "2026-12-17T17:00:39+00:00"
+      },
+      {
+        "title": "Son associé sort leur guide avant lui",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "FA3IKSJSE-s",
+        "thumbnail": "https://i.ytimg.com/vi/FA3IKSJSE-s/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=FA3IKSJSE-s",
+        "publishedAt": "2026-12-17T17:00:13+00:00"
+      },
+      {
+        "title": "On élit le meilleur aspirateur avec @Djilsi et y’en a un qui sort du lot (c’est pas le Dyson)",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "XKojR-ztPPM",
+        "thumbnail": "https://i.ytimg.com/vi/XKojR-ztPPM/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=XKojR-ztPPM",
+        "publishedAt": "2026-12-17T16:22:58+00:00"
+      },
+      {
+        "title": "LE CODE DE LA ROUTE EST ILLÉGAL DEPUIS 1921 ?",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "ePMiDiJrDIA",
+        "thumbnail": "https://i.ytimg.com/vi/ePMiDiJrDIA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ePMiDiJrDIA",
+        "publishedAt": "2026-12-17T16:00:21+00:00"
       },
       {
         "title": "On apporte un bain nordique dans ma maison perdue dans les bois",
@@ -174,44 +182,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Dites-le à HN : le Canada vient d'adopter le projet de loi C-22 qui détruit la vie privée, les entreprises partent",
-        "titleOriginal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-        "url": "https://news.ycombinator.com/item?id=50927980",
-        "source": "news.ycombinator.com",
-        "score": 1927,
-        "comments": 763,
-        "hnUrl": "https://news.ycombinator.com/item?id=50927980",
-        "date": "il y a 13 h"
-      },
-      {
-        "title": "La fin d'Anna's Archive",
-        "titleOriginal": "The end of Anna's Archive",
-        "url": "https://annas-archive.gl/",
-        "source": "annas-archive.gl",
-        "score": 3478,
-        "comments": 864,
-        "hnUrl": "https://news.ycombinator.com/item?id=50924202",
-        "date": "il y a 18 h"
-      },
-      {
-        "title": "Les dispositifs de protection d’Opus 5.5 se déclenchent lorsqu’on pose des questions sur le GPU de Huawei et les modèles locaux",
-        "titleOriginal": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-        "url": "https://news.ycombinator.com/item?id=50933107",
-        "source": "news.ycombinator.com",
-        "score": 306,
-        "comments": 121,
-        "hnUrl": "https://news.ycombinator.com/item?id=50933107",
+        "title": "L’adoption du projet de loi C-22 est une erreur générationnelle",
+        "titleOriginal": "Bill C-22's passage is a generational mistake",
+        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+        "source": "openmedia.org",
+        "score": 819,
+        "comments": 195,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936183",
         "date": "il y a 4 h"
       },
       {
-        "title": "Maîtrisez votre téléphone",
-        "titleOriginal": "Own Your Phone",
-        "url": "https://www.ownyourphone.org/",
-        "source": "ownyourphone.org",
-        "score": 1426,
-        "comments": 393,
-        "hnUrl": "https://news.ycombinator.com/item?id=50925154",
-        "date": "il y a 17 h"
+        "title": "OpenCode abandonne Electron pour Rust natif : jusqu’à 100 fois plus rapide, 40 Mo de RAM",
+        "titleOriginal": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
+        "url": "https://opencode.ai/changelog/v2.6.0",
+        "source": "opencode.ai",
+        "score": 527,
+        "comments": 276,
+        "hnUrl": "https://news.ycombinator.com/item?id=50936753",
+        "date": "il y a 3 h"
+      },
+      {
+        "title": "Google a suspendu l’ensemble de notre projet GCP en raison d’une violation présumée des conditions d’utilisation de Gemini",
+        "titleOriginal": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+        "source": "canarics.com",
+        "score": 239,
+        "comments": 110,
+        "hnUrl": "https://news.ycombinator.com/item?id=50938539",
+        "date": "il y a 2 h"
+      },
+      {
+        "title": "Mistral 5 Nano et Flash",
+        "titleOriginal": "Mistral 5 Nano and Flash",
+        "url": "https://mistral.ai/news/mistral-5/",
+        "source": "mistral.ai",
+        "score": 32,
+        "comments": 86,
+        "hnUrl": "https://news.ycombinator.com/item?id=50940325",
+        "date": "il y a 13 min"
       }
     ]
   },
