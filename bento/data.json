@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2026-12-17T06:22:19.440Z",
+  "updatedAt": "2026-12-17T13:36:29.593Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 9,
-      "feelsLike": 5,
+      "temp": 11,
+      "feelsLike": 9,
       "code": 3,
-      "wind": 16,
-      "humidity": 85
+      "wind": 9,
+      "humidity": 83
     },
     "forecast": [
       {
         "date": "2026-12-17",
         "code": 61,
-        "tmax": 10,
+        "tmax": 11,
         "tmin": 5
       },
       {
         "date": "2026-12-18",
         "code": 80,
-        "tmax": 12,
+        "tmax": 11,
         "tmin": 8
       },
       {
         "date": "2026-12-19",
-        "code": 61,
+        "code": 80,
         "tmax": 12,
         "tmin": 7
       },
       {
         "date": "2026-12-20",
-        "code": 80,
+        "code": 3,
         "tmax": 10,
         "tmin": 7
       }
@@ -50,7 +50,89 @@
     ]
   },
   "youtube": {
-    "videos": []
+    "videos": [
+      {
+        "title": "ILS DEMANDENT À MACRON DE NE PLUS AVOIR À PAYER D'IMPÔTS !",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "I-V9X6Gd_2U",
+        "thumbnail": "https://i.ytimg.com/vi/I-V9X6Gd_2U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=I-V9X6Gd_2U",
+        "publishedAt": "2026-12-17T13:00:16+00:00"
+      },
+      {
+        "title": "@Emilien2345 se sent vieillir",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "HLJFVsUgfGI",
+        "thumbnail": "https://i.ytimg.com/vi/HLJFVsUgfGI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HLJFVsUgfGI",
+        "publishedAt": "2026-12-17T09:09:21+00:00"
+      },
+      {
+        "title": "Je ne voulais pas que mes parents paient mes études",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "tUY8gL2__Rw",
+        "thumbnail": "https://i.ytimg.com/vi/tUY8gL2__Rw/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=tUY8gL2__Rw",
+        "publishedAt": "2026-12-17T09:00:29+00:00"
+      },
+      {
+        "title": "INSIDERS #5 : L’intelligence artificielle représente-t-elle un danger pour l’humanité ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "hX4KUNTl9gY",
+        "thumbnail": "https://i.ytimg.com/vi/hX4KUNTl9gY/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=hX4KUNTl9gY",
+        "publishedAt": "2026-12-16T17:00:07+00:00"
+      },
+      {
+        "title": "On apporte un bain nordique dans ma maison perdue dans les bois",
+        "channel": "17h17",
+        "channelHandle": "17heures17",
+        "videoId": "bvBEkkORcAo",
+        "thumbnail": "https://i.ytimg.com/vi/bvBEkkORcAo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=bvBEkkORcAo",
+        "publishedAt": "2026-12-13T16:17:35+00:00"
+      },
+      {
+        "title": "TOUTES NOS DERNIÈRES AVANCÉES SUR CE PROJET HORS NORME",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "qcXiQYLXJag",
+        "thumbnail": "https://i.ytimg.com/vi/qcXiQYLXJag/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qcXiQYLXJag",
+        "publishedAt": "2026-12-13T14:37:13+00:00"
+      },
+      {
+        "title": "Rénovation complète du salon après 50 ans sans travaux",
+        "channel": "Paulygones",
+        "channelHandle": "Paulygones",
+        "videoId": "MUefDkgL5es",
+        "thumbnail": "https://i.ytimg.com/vi/MUefDkgL5es/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MUefDkgL5es",
+        "publishedAt": "2026-12-12T13:00:05+00:00"
+      },
+      {
+        "title": "J’ai passé 48H dans la ville du futur en Chine",
+        "channel": "Ramy",
+        "channelHandle": "SneakyRamy",
+        "videoId": "WH0aCfCv7yU",
+        "thumbnail": "https://i.ytimg.com/vi/WH0aCfCv7yU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WH0aCfCv7yU",
+        "publishedAt": "2026-12-06T17:00:14+00:00"
+      },
+      {
+        "title": "Ce piège était fait pour SYLVAIN 🤯",
+        "channel": "SQUEEZIE",
+        "channelHandle": "Squeezie",
+        "videoId": "PD6mLUFfHMs",
+        "thumbnail": "https://i.ytimg.com/vi/PD6mLUFfHMs/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=PD6mLUFfHMs",
+        "publishedAt": "2026-12-06T15:25:42+00:00"
+      }
+    ]
   },
   "films": {
     "top5": []
@@ -72,13 +154,13 @@
       {
         "repo": "bytosUI/dailywater",
         "message": "Prénom personnalisable par utilisateur",
-        "time": "il y a 30 sem",
+        "time": "il y a 31 sem",
         "url": "https://github.com/bytosUI/dailywater/commit/2f501c88185f39ac7b819bdf5d887fee9c966789"
       },
       {
         "repo": "bytosUI/dailywater",
         "message": "Initial commit: DailyWater PWA",
-        "time": "il y a 30 sem",
+        "time": "il y a 31 sem",
         "url": "https://github.com/bytosUI/dailywater/commit/5ca4303b31b1cc2faa98b652ef7e94f33cd7b0be"
       },
       {
@@ -92,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Dites-le à HN : le Canada vient d'adopter le projet de loi C-22, qui porte atteinte à la vie privée, et les entreprises partent",
+        "title": "Dites-le à HN : le Canada vient d'adopter le projet de loi C-22 qui détruit la vie privée, les entreprises partent",
         "titleOriginal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
         "url": "https://news.ycombinator.com/item?id=50927980",
         "source": "news.ycombinator.com",
-        "score": 1042,
-        "comments": 420,
+        "score": 1927,
+        "comments": 763,
         "hnUrl": "https://news.ycombinator.com/item?id=50927980",
-        "date": "il y a 6 h"
+        "date": "il y a 13 h"
       },
       {
         "title": "La fin d'Anna's Archive",
         "titleOriginal": "The end of Anna's Archive",
         "url": "https://annas-archive.gl/",
         "source": "annas-archive.gl",
-        "score": 2782,
-        "comments": 682,
+        "score": 3478,
+        "comments": 864,
         "hnUrl": "https://news.ycombinator.com/item?id=50924202",
-        "date": "il y a 11 h"
+        "date": "il y a 18 h"
       },
       {
-        "title": "Condamner le comportement antiscientifique d’Alpöge et d’Anthropic",
-        "titleOriginal": "Condemn Alpöge and Anthropic's anti-scientific behavior",
-        "url": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
-        "source": "proofsandprompts.com",
-        "score": 126,
-        "comments": 78,
-        "hnUrl": "https://news.ycombinator.com/item?id=50930674",
-        "date": "il y a 2 h"
+        "title": "Les dispositifs de protection d’Opus 5.5 se déclenchent lorsqu’on pose des questions sur le GPU de Huawei et les modèles locaux",
+        "titleOriginal": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+        "url": "https://news.ycombinator.com/item?id=50933107",
+        "source": "news.ycombinator.com",
+        "score": 306,
+        "comments": 121,
+        "hnUrl": "https://news.ycombinator.com/item?id=50933107",
+        "date": "il y a 4 h"
       },
       {
         "title": "Maîtrisez votre téléphone",
         "titleOriginal": "Own Your Phone",
         "url": "https://www.ownyourphone.org/",
         "source": "ownyourphone.org",
-        "score": 947,
-        "comments": 268,
+        "score": 1426,
+        "comments": 393,
         "hnUrl": "https://news.ycombinator.com/item?id=50925154",
-        "date": "il y a 10 h"
+        "date": "il y a 17 h"
       }
     ]
   },
