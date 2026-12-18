@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-18T07:39:45.761Z",
+  "updatedAt": "2026-12-18T14:37:29.228Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 9,
-      "feelsLike": 7,
-      "code": 61,
-      "wind": 13,
-      "humidity": 93
+      "temp": 11,
+      "feelsLike": 9,
+      "code": 2,
+      "wind": 14,
+      "humidity": 76
     },
     "forecast": [
       {
@@ -25,7 +25,7 @@
       {
         "date": "2026-12-20",
         "code": 80,
-        "tmax": 9,
+        "tmax": 10,
         "tmin": 7
       },
       {
@@ -37,20 +37,46 @@
     ]
   },
   "twitch": {
-    "live": [],
+    "live": [
+      {
+        "user": "origatwitch",
+        "displayName": "OrigaTwitch",
+        "game": "Talk Shows & Podcasts",
+        "viewers": 933,
+        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/01cbee17-78c4-42ab-9dae-fb05458cef6f-profile_image-300x300.png",
+        "url": "https://twitch.tv/origatwitch"
+      }
+    ],
     "offline": [
       "domingo",
       "bastiui",
       "hardisk",
       "micode",
       "nowtechteam",
-      "origatwitch",
       "firsteam",
       "thetangerineclub"
     ]
   },
   "youtube": {
     "videos": [
+      {
+        "title": "CE RITUEL AU BUREAU FAIT DE VOUS DES SALARIÉS MÉDIOCRES  !",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "HDUqwD9Sp5U",
+        "thumbnail": "https://i.ytimg.com/vi/HDUqwD9Sp5U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=HDUqwD9Sp5U",
+        "publishedAt": "2026-12-18T13:00:19+00:00"
+      },
+      {
+        "title": "Sans le travail à distance, ils n'auraient jamais eu de travail",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "VQWC5ZMvA04",
+        "thumbnail": "https://i.ytimg.com/vi/VQWC5ZMvA04/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VQWC5ZMvA04",
+        "publishedAt": "2026-12-18T09:00:08+00:00"
+      },
       {
         "title": "Italian Brain Rot : L'IA est-elle en train de lobotomiser internet ?",
         "channel": "Silicon Carne 🌶️",
@@ -59,15 +85,6 @@
         "thumbnail": "https://i.ytimg.com/vi/2FfttzZjwPo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=2FfttzZjwPo",
         "publishedAt": "2026-12-17T17:00:39+00:00"
-      },
-      {
-        "title": "Son associé sort leur guide avant lui",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "FA3IKSJSE-s",
-        "thumbnail": "https://i.ytimg.com/vi/FA3IKSJSE-s/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=FA3IKSJSE-s",
-        "publishedAt": "2026-12-17T17:00:13+00:00"
       },
       {
         "title": "On élit le meilleur aspirateur avec @Djilsi et y’en a un qui sort du lot (c’est pas le Dyson)",
@@ -88,6 +105,15 @@
         "publishedAt": "2026-12-13T16:17:35+00:00"
       },
       {
+        "title": "TOUTES NOS DERNIÈRES AVANCÉES SUR CE PROJET HORS NORME",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "qcXiQYLXJag",
+        "thumbnail": "https://i.ytimg.com/vi/qcXiQYLXJag/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=qcXiQYLXJag",
+        "publishedAt": "2026-12-13T14:37:13+00:00"
+      },
+      {
         "title": "Rénovation complète du salon après 50 ans sans travaux",
         "channel": "Paulygones",
         "channelHandle": "Paulygones",
@@ -95,6 +121,15 @@
         "thumbnail": "https://i.ytimg.com/vi/MUefDkgL5es/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=MUefDkgL5es",
         "publishedAt": "2026-12-12T13:00:05+00:00"
+      },
+      {
+        "title": "J’ai passé 48H dans la ville du futur en Chine",
+        "channel": "Ramy",
+        "channelHandle": "SneakyRamy",
+        "videoId": "WH0aCfCv7yU",
+        "thumbnail": "https://i.ytimg.com/vi/WH0aCfCv7yU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=WH0aCfCv7yU",
+        "publishedAt": "2026-12-06T17:00:14+00:00"
       },
       {
         "title": "Ce piège était fait pour SYLVAIN 🤯",
@@ -147,44 +182,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "La communauté Hacker News de votre ville",
-        "titleOriginal": "The Hacker News community in your city",
-        "url": "https://meet.hn",
-        "source": "meet.hn",
-        "score": 205,
-        "comments": 51,
-        "hnUrl": "https://news.ycombinator.com/item?id=50947153",
+        "title": "Show HN: Everything Is Shit Now",
+        "titleOriginal": "Show HN: Everything Is Shit Now",
+        "url": "https://enshittification.peng.ly/",
+        "source": "enshittification.peng.ly",
+        "score": 522,
+        "comments": 240,
+        "hnUrl": "https://news.ycombinator.com/item?id=50950460",
         "date": "il y a 2 h"
       },
       {
-        "title": "NoModem – LTE sur un ESP32-S3 à 5 $ : pas de puce modem, pas de carte SIM",
-        "titleOriginal": "NoModem – LTE on a $5 ESP32-S3: no modem chip, no SIM card",
-        "url": "https://github.com/jonathanmuller/NoModem",
-        "source": "github.com",
-        "score": 68,
-        "comments": 14,
-        "hnUrl": "https://news.ycombinator.com/item?id=50947421",
+        "title": "Long Live Anna's Archive",
+        "titleOriginal": "Long Live Anna's Archive",
+        "url": "https://murugappan.com/long-live-annas-archive/",
+        "source": "murugappan.com",
+        "score": 108,
+        "comments": 35,
+        "hnUrl": "https://news.ycombinator.com/item?id=50951237",
         "date": "il y a 1 h"
       },
       {
-        "title": "Mistral 5 Nano et Flash",
-        "titleOriginal": "Mistral 5 Nano and Flash",
-        "url": "https://mistral.ai/news/mistral-5/",
-        "source": "mistral.ai",
-        "score": 1245,
-        "comments": 332,
-        "hnUrl": "https://news.ycombinator.com/item?id=50940325",
-        "date": "il y a 13 h"
+        "title": "IP address retention by ISPs approved in Germany",
+        "titleOriginal": "IP address retention by ISPs approved in Germany",
+        "url": "https://www.bundestag.de/dokumente/textarchiv/2026/kw51-de-ip-adressspeicherung-1245328",
+        "source": "bundestag.de",
+        "score": 275,
+        "comments": 196,
+        "hnUrl": "https://news.ycombinator.com/item?id=50950000",
+        "date": "il y a 3 h"
       },
       {
-        "title": "L'adoption du projet de loi C-22 est une erreur générationnelle",
-        "titleOriginal": "Bill C-22's passage is a generational mistake",
-        "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
-        "source": "openmedia.org",
-        "score": 1447,
-        "comments": 397,
-        "hnUrl": "https://news.ycombinator.com/item?id=50936183",
-        "date": "il y a 17 h"
+        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "titleOriginal": "Lies, Damned Lies, and AI Benchmarks",
+        "url": "https://hamel.dev/blog/posts/benchmarks/",
+        "source": "hamel.dev",
+        "score": 230,
+        "comments": 87,
+        "hnUrl": "https://news.ycombinator.com/item?id=50948647",
+        "date": "il y a 5 h"
       }
     ]
   },
