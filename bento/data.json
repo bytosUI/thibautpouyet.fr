@@ -1,21 +1,15 @@
 {
-  "updatedAt": "2026-12-18T22:58:15.659Z",
+  "updatedAt": "2026-12-19T01:55:56.843Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 9,
-      "feelsLike": 6,
-      "code": 3,
-      "wind": 15,
-      "humidity": 85
+      "feelsLike": 5,
+      "code": 61,
+      "wind": 17,
+      "humidity": 82
     },
     "forecast": [
-      {
-        "date": "2026-12-18",
-        "code": 80,
-        "tmax": 12,
-        "tmin": 9
-      },
       {
         "date": "2026-12-19",
         "code": 80,
@@ -33,20 +27,17 @@
         "code": 80,
         "tmax": 8,
         "tmin": 5
+      },
+      {
+        "date": "2026-12-22",
+        "code": 61,
+        "tmax": 7,
+        "tmin": 4
       }
     ]
   },
   "twitch": {
-    "live": [
-      {
-        "user": "thetangerineclub",
-        "displayName": "TheTangerineClub",
-        "game": "Music",
-        "viewers": 131,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/8d754a14-7a10-443a-a9e3-4e3774d30c71-profile_image-300x300.jpeg",
-        "url": "https://twitch.tv/thetangerineclub"
-      }
-    ],
+    "live": [],
     "offline": [
       "domingo",
       "bastiui",
@@ -54,7 +45,8 @@
       "micode",
       "nowtechteam",
       "origatwitch",
-      "firsteam"
+      "firsteam",
+      "thetangerineclub"
     ]
   },
   "youtube": {
@@ -182,44 +174,44 @@
   "hackernews": {
     "items": [
       {
+        "title": "Trois bugs dans l’analyseur Rattle vérifié d’Anthropic",
+        "titleOriginal": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "source": "modulovalue.com",
+        "score": 231,
+        "comments": 56,
+        "hnUrl": "https://news.ycombinator.com/item?id=50958822",
+        "date": "il y a 2 h"
+      },
+      {
         "title": "Triage du swarm de torrents d'Anna's Archive",
         "titleOriginal": "Anna's Archive Torrent Swarm Triage",
         "url": "https://project-elyx.github.io/ATor/",
         "source": "project-elyx.github.io",
-        "score": 745,
-        "comments": 234,
+        "score": 882,
+        "comments": 279,
         "hnUrl": "https://news.ycombinator.com/item?id=50955002",
-        "date": "il y a 4 h"
+        "date": "il y a 7 h"
       },
       {
-        "title": "Muse Glimmer 30B",
-        "titleOriginal": "Muse Glimmer 30B",
+        "title": "Muse Glimmer 1.5",
+        "titleOriginal": "Muse Glimmer 1.5",
         "url": "https://dev.meta.ai/models/muse-glimmer",
         "source": "dev.meta.ai",
-        "score": 134,
-        "comments": 38,
+        "score": 308,
+        "comments": 96,
         "hnUrl": "https://news.ycombinator.com/item?id=50957517",
-        "date": "il y a 1 h"
+        "date": "il y a 4 h"
       },
       {
         "title": "Redis confirme la violation de GitHub : des comptes détournés ont compromis la clé de signature",
         "titleOriginal": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
         "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "source": "knoxcall.com",
-        "score": 104,
-        "comments": 25,
+        "score": 174,
+        "comments": 68,
         "hnUrl": "https://news.ycombinator.com/item?id=50957204",
-        "date": "il y a 2 h"
-      },
-      {
-        "title": "Les nouvelles versions de CockroachDB vont passer en code source fermé",
-        "titleOriginal": "New versions of CockroachDB are going to be closed source",
-        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
-        "source": "cockroachlabs.com",
-        "score": 121,
-        "comments": 83,
-        "hnUrl": "https://news.ycombinator.com/item?id=50957123",
-        "date": "il y a 2 h"
+        "date": "il y a 4 h"
       }
     ]
   },
