@@ -1,20 +1,20 @@
 {
-  "updatedAt": "2026-12-20T09:38:22.840Z",
+  "updatedAt": "2026-12-20T15:30:13.715Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 8,
-      "feelsLike": 5,
+      "temp": 9,
+      "feelsLike": 7,
       "code": 3,
-      "wind": 11,
-      "humidity": 79
+      "wind": 9,
+      "humidity": 76
     },
     "forecast": [
       {
         "date": "2026-12-20",
         "code": 80,
-        "tmax": 9,
-        "tmin": 8
+        "tmax": 10,
+        "tmin": 7
       },
       {
         "date": "2026-12-21",
@@ -31,8 +31,8 @@
       {
         "date": "2026-12-23",
         "code": 61,
-        "tmax": 8,
-        "tmin": 5
+        "tmax": 7,
+        "tmin": 4
       }
     ]
   },
@@ -52,22 +52,31 @@
   "youtube": {
     "videos": [
       {
-        "title": "Comment se démarquer de 80 % des candidats ?",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "LeMtq1PXDok",
-        "thumbnail": "https://i.ytimg.com/vi/LeMtq1PXDok/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=LeMtq1PXDok",
-        "publishedAt": "2026-12-20T09:00:28+00:00"
-      },
-      {
-        "title": "IL A TRANSFORMÉ UNE BOÎTE DE 2000 SALARIÉS AVEC L'IA EN 5 MOIS",
+        "title": "FLIC CORROMPU : MENACÉ EN PRISON, SAMY NACERI LUI SAUVE LA MISE",
         "channel": "LEGEND",
         "channelHandle": "legendmedia",
-        "videoId": "dj-ZhccWssA",
-        "thumbnail": "https://i.ytimg.com/vi/dj-ZhccWssA/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=dj-ZhccWssA",
-        "publishedAt": "2026-12-19T18:00:39+00:00"
+        "videoId": "kL0JQnmbk7c",
+        "thumbnail": "https://i.ytimg.com/vi/kL0JQnmbk7c/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kL0JQnmbk7c",
+        "publishedAt": "2026-12-20T14:00:05+00:00"
+      },
+      {
+        "title": "Le full organique, c'est mort",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "0sTeYqBbV8w",
+        "thumbnail": "https://i.ytimg.com/vi/0sTeYqBbV8w/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=0sTeYqBbV8w",
+        "publishedAt": "2026-12-20T12:00:16+00:00"
+      },
+      {
+        "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "GRWlpzUIfeE",
+        "thumbnail": "https://i.ytimg.com/vi/GRWlpzUIfeE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GRWlpzUIfeE",
+        "publishedAt": "2026-12-20T09:37:53+00:00"
       },
       {
         "title": "L’AFTER : 9 prédictions choc pour 2027 !",
@@ -95,15 +104,6 @@
         "thumbnail": "https://i.ytimg.com/vi/bvBEkkORcAo/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=bvBEkkORcAo",
         "publishedAt": "2026-12-13T16:17:35+00:00"
-      },
-      {
-        "title": "TOUTES NOS DERNIÈRES AVANCÉES SUR CE PROJET HORS NORME",
-        "channel": "Rachel & Emilien - Rénovation",
-        "channelHandle": "racheletemilien",
-        "videoId": "qcXiQYLXJag",
-        "thumbnail": "https://i.ytimg.com/vi/qcXiQYLXJag/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=qcXiQYLXJag",
-        "publishedAt": "2026-12-13T14:37:13+00:00"
       },
       {
         "title": "Rénovation complète du salon après 50 ans sans travaux",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "La nouvelle API Content Mapper de TypeScript est un atout majeur",
+        "title": "Bloquez le trafic Anthropic sur vos sites Web",
+        "titleOriginal": "Block Anthropic traffic from your websites",
+        "url": "https://github.com/LEXUGE/robotic",
+        "source": "github.com",
+        "score": 612,
+        "comments": 283,
+        "hnUrl": "https://news.ycombinator.com/item?id=50976255",
+        "date": "il y a 2 h"
+      },
+      {
+        "title": "Show HN : Un navigateur Web pour s'aventurer dans des terriers de lapin",
+        "titleOriginal": "Show HN: A web browser for going down rabbit holes",
+        "url": "https://news.ycombinator.com/item?id=50975131",
+        "source": "news.ycombinator.com",
+        "score": 193,
+        "comments": 95,
+        "hnUrl": "https://news.ycombinator.com/item?id=50975131",
+        "date": "il y a 5 h"
+      },
+      {
+        "title": "La nouvelle API Content Mapper de TypeScript est un événement majeur",
         "titleOriginal": "TypeScript's new Content Mapper API is a big deal",
         "url": "https://colinhacks.com/essays/typescript-content-mappers",
         "source": "colinhacks.com",
-        "score": 81,
-        "comments": 10,
+        "score": 333,
+        "comments": 87,
         "hnUrl": "https://news.ycombinator.com/item?id=50974454",
-        "date": "il y a 1 h"
+        "date": "il y a 7 h"
       },
       {
-        "title": "DeepSeek v4.1 1214 Flash non censuré le moins cher/le plus rapide – 812 tokens/s",
-        "titleOriginal": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-        "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-        "source": "compute.cheap",
-        "score": 384,
-        "comments": 159,
-        "hnUrl": "https://news.ycombinator.com/item?id=50972876",
-        "date": "il y a 6 h"
-      },
-      {
-        "title": "La norme Simula 1986 reconstruite est désormais disponible",
-        "titleOriginal": "The reconstructed Simula 1986 standard is now available",
-        "url": "https://news.ycombinator.com/item?id=50929628",
-        "source": "news.ycombinator.com",
-        "score": 57,
-        "comments": 0,
-        "hnUrl": "https://news.ycombinator.com/item?id=50929628",
-        "date": "il y a 3 j"
-      },
-      {
-        "title": "Dites à HN : Opus 5.5 refuse de travailler sur tout code « proche de la biologie »",
-        "titleOriginal": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-        "url": "https://news.ycombinator.com/item?id=50968353",
-        "source": "news.ycombinator.com",
-        "score": 1459,
-        "comments": 461,
-        "hnUrl": "https://news.ycombinator.com/item?id=50968353",
-        "date": "il y a 15 h"
+        "title": "Rome : Rise and Fall – Un nouveau jeu de stratégie pour C64",
+        "titleOriginal": "Rome: Rise and Fall – A new C64 strategy game",
+        "url": "https://windigoproductions.itch.io/rome-rise-and-fall",
+        "source": "windigoproductions.itch.io",
+        "score": 58,
+        "comments": 8,
+        "hnUrl": "https://news.ycombinator.com/item?id=50937697",
+        "date": "il y a 2 j"
       }
     ]
   },
