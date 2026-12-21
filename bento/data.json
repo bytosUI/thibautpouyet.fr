@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-21T08:25:04.638Z",
+  "updatedAt": "2026-12-21T18:04:03.800Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 7,
-      "feelsLike": 5,
+      "feelsLike": 4,
       "code": 3,
-      "wind": 7,
-      "humidity": 94
+      "wind": 12,
+      "humidity": 90
     },
     "forecast": [
       {
         "date": "2026-12-21",
-        "code": 80,
+        "code": 61,
         "tmax": 9,
         "tmin": 6
       },
       {
         "date": "2026-12-22",
         "code": 61,
-        "tmax": 8,
-        "tmin": 3
+        "tmax": 7,
+        "tmin": 6
       },
       {
         "date": "2026-12-23",
         "code": 61,
-        "tmax": 7,
-        "tmin": 3
+        "tmax": 8,
+        "tmin": 4
       },
       {
         "date": "2026-12-24",
-        "code": 80,
-        "tmax": 11,
+        "code": 3,
+        "tmax": 8,
         "tmin": 7
       }
     ]
@@ -52,13 +52,49 @@
   "youtube": {
     "videos": [
       {
-        "title": "ACCUSÉ D'ÊTRE UN FLIC RIPOU : IL RACONTE SA PREMIÈRE NUIT EN PRISON",
+        "title": "Révéler ton vote ou ton salaire ? 🤔",
+        "channel": "SQUEEZIE",
+        "channelHandle": "Squeezie",
+        "videoId": "jW6hrQT5zzc",
+        "thumbnail": "https://i.ytimg.com/vi/jW6hrQT5zzc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jW6hrQT5zzc",
+        "publishedAt": "2026-12-21T17:49:42+00:00"
+      },
+      {
+        "title": "18 ans au même poste : le déclic qui l'a fait bouger",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "VBKeXoyiKAU",
+        "thumbnail": "https://i.ytimg.com/vi/VBKeXoyiKAU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=VBKeXoyiKAU",
+        "publishedAt": "2026-12-21T17:00:33+00:00"
+      },
+      {
+        "title": "SpaceX vs LeCun : qui a raison sur l'IA spatiale ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "MP1gkC5Ql7g",
+        "thumbnail": "https://i.ytimg.com/vi/MP1gkC5Ql7g/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MP1gkC5Ql7g",
+        "publishedAt": "2026-12-21T17:00:21+00:00"
+      },
+      {
+        "title": "ORISHA : \"NOUS SOMMES DERRIÈRE LA TECHNOLOGIE QUI VOUS AIDE À VIVRE VOTRE VIE SANS ACCROC\"",
         "channel": "LEGEND",
         "channelHandle": "legendmedia",
-        "videoId": "sx550lwBy1o",
-        "thumbnail": "https://i.ytimg.com/vi/sx550lwBy1o/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=sx550lwBy1o",
-        "publishedAt": "2026-12-21T08:00:37+00:00"
+        "videoId": "YTlzVX5tkCA",
+        "thumbnail": "https://i.ytimg.com/vi/YTlzVX5tkCA/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=YTlzVX5tkCA",
+        "publishedAt": "2026-12-21T17:00:05+00:00"
+      },
+      {
+        "title": "Le réservoir de cet aspirateur se vide tout seul (ft @Djilsi)",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "fToAhrUaCcI",
+        "thumbnail": "https://i.ytimg.com/vi/fToAhrUaCcI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=fToAhrUaCcI",
+        "publishedAt": "2026-12-21T16:26:13+00:00"
       },
       {
         "title": "Une rencontre a changé mes plans à Hong Kong",
@@ -70,15 +106,6 @@
         "publishedAt": "2026-12-20T17:00:35+00:00"
       },
       {
-        "title": "Réussir quand tout le monde t'a dit « c'est pas pour toi »",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "tVf9nduhIn0",
-        "thumbnail": "https://i.ytimg.com/vi/tVf9nduhIn0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=tVf9nduhIn0",
-        "publishedAt": "2026-12-20T17:00:19+00:00"
-      },
-      {
         "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
         "channel": "Rachel & Emilien - Rénovation",
         "channelHandle": "racheletemilien",
@@ -86,24 +113,6 @@
         "thumbnail": "https://i.ytimg.com/vi/GRWlpzUIfeE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=GRWlpzUIfeE",
         "publishedAt": "2026-12-20T09:37:53+00:00"
-      },
-      {
-        "title": "L’AFTER : 9 prédictions choc pour 2027 !",
-        "channel": "Silicon Carne 🌶️",
-        "channelHandle": "siliconcarnepod",
-        "videoId": "HXFSED9BV0E",
-        "thumbnail": "https://i.ytimg.com/vi/HXFSED9BV0E/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=HXFSED9BV0E",
-        "publishedAt": "2026-12-18T18:30:34+00:00"
-      },
-      {
-        "title": "Juste le minimum pour jouer à Outer Wilds",
-        "channel": "Mcfly et Carlito",
-        "channelHandle": "LeFatShow",
-        "videoId": "-UkJ4GSp-O8",
-        "thumbnail": "https://i.ytimg.com/vi/-UkJ4GSp-O8/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=-UkJ4GSp-O8",
-        "publishedAt": "2026-12-18T17:00:00+00:00"
       },
       {
         "title": "On apporte un bain nordique dans ma maison perdue dans les bois",
@@ -122,15 +131,6 @@
         "thumbnail": "https://i.ytimg.com/vi/MUefDkgL5es/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=MUefDkgL5es",
         "publishedAt": "2026-12-12T13:00:05+00:00"
-      },
-      {
-        "title": "Ce piège était fait pour SYLVAIN 🤯",
-        "channel": "SQUEEZIE",
-        "channelHandle": "Squeezie",
-        "videoId": "PD6mLUFfHMs",
-        "thumbnail": "https://i.ytimg.com/vi/PD6mLUFfHMs/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=PD6mLUFfHMs",
-        "publishedAt": "2026-12-06T15:25:42+00:00"
       }
     ]
   },
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "J'ai un flux en direct des titres de chat Gemini de tout le monde",
-        "titleOriginal": "I got a live feed of everyone's Gemini chat titles",
-        "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
-        "source": "paul.koeck.dev",
-        "score": 724,
-        "comments": 182,
-        "hnUrl": "https://news.ycombinator.com/item?id=50980867",
-        "date": "il y a 12 h"
+        "title": "Pi Roam",
+        "titleOriginal": "Pi Roam",
+        "url": "https://pi.dev/roam",
+        "source": "pi.dev",
+        "score": 159,
+        "comments": 41,
+        "hnUrl": "https://news.ycombinator.com/item?id=50993391",
+        "date": "il y a 58 min"
       },
       {
-        "title": "La loi japonaise sur les smartphones un an après : baisse des frais liés aux applications, 4 % des utilisateurs ont changé de navigateur ou de moteur de recherche",
-        "titleOriginal": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
-        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-        "source": "tokyobrief.com",
-        "score": 167,
-        "comments": 63,
-        "hnUrl": "https://news.ycombinator.com/item?id=50983461",
-        "date": "il y a 8 h"
+        "title": "4 000 compétences d'agents malveillants sur skills.sh livrent un logiciel de vol d'informations Windows",
+        "titleOriginal": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "source": "research.jfrog.com",
+        "score": 119,
+        "comments": 39,
+        "hnUrl": "https://news.ycombinator.com/item?id=50992330",
+        "date": "il y a 2 h"
       },
       {
-        "title": "Demandez à HN : Quelles sont vos prédictions pour 2027 ?",
-        "titleOriginal": "Ask HN: What are your predictions for 2027?",
-        "url": "https://news.ycombinator.com/item?id=50977627",
-        "source": "news.ycombinator.com",
-        "score": 534,
-        "comments": 1127,
-        "hnUrl": "https://news.ycombinator.com/item?id=50977627",
-        "date": "il y a 17 h"
+        "title": "GPT‑Ada aide les physiciens à progresser sur des problèmes vieux de plusieurs décennies",
+        "titleOriginal": "GPT‑Ada helps physicists make progress on decades-old problems",
+        "url": "https://openai.com/index/gpt-ada-physics/",
+        "source": "openai.com",
+        "score": 233,
+        "comments": 64,
+        "hnUrl": "https://news.ycombinator.com/item?id=50990663",
+        "date": "il y a 4 h"
       },
       {
-        "title": "Anthropic pour empêcher Claude d’être utilisé pour pré-entraîner de nouveaux modèles d’IA",
-        "titleOriginal": "Anthropic to block Claude from being used to pretrain new AI models",
-        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-        "source": "cnbc.com",
-        "score": 502,
-        "comments": 100,
-        "hnUrl": "https://news.ycombinator.com/item?id=50984048",
-        "date": "il y a 6 h"
+        "title": "L'anti-singularité",
+        "titleOriginal": "The Anti-Singularity",
+        "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
+        "source": "math.columbia.edu",
+        "score": 139,
+        "comments": 62,
+        "hnUrl": "https://news.ycombinator.com/item?id=50991498",
+        "date": "il y a 3 h"
       }
     ]
   },
