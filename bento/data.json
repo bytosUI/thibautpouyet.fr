@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:00:09.939Z",
+  "updatedAt": "2026-12-21T01:56:57.206Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
@@ -7,19 +7,19 @@
       "feelsLike": 5,
       "code": 3,
       "wind": 7,
-      "humidity": 94
+      "humidity": 95
     },
     "forecast": [
       {
         "date": "2026-12-21",
-        "code": 80,
+        "code": 61,
         "tmax": 9,
         "tmin": 6
       },
       {
         "date": "2026-12-22",
         "code": 80,
-        "tmax": 8,
+        "tmax": 7,
         "tmin": 4
       },
       {
@@ -178,18 +178,28 @@
         "titleOriginal": "I got a live feed of everyone's Gemini chat titles",
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
         "source": "paul.koeck.dev",
-        "score": 225,
-        "comments": 63,
+        "score": 474,
+        "comments": 148,
         "hnUrl": "https://news.ycombinator.com/item?id=50980867",
-        "date": "il y a 3 h"
+        "date": "il y a 6 h"
+      },
+      {
+        "title": "La loi japonaise sur les smartphones un an après : baisse des frais liés aux applications, 4 % des utilisateurs ont changé de navigateur ou de moteur de recherche",
+        "titleOriginal": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
+        "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+        "source": "tokyobrief.com",
+        "score": 38,
+        "comments": 8,
+        "hnUrl": "https://news.ycombinator.com/item?id=50983461",
+        "date": "il y a 1 h"
       },
       {
         "title": "Notes sur l’architecture du Mistral 5",
         "titleOriginal": "Mistral 5 Architecture Notes",
         "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
         "source": "sebastianraschka.com",
-        "score": 275,
-        "comments": 36,
+        "score": 351,
+        "comments": 45,
         "hnUrl": "https://news.ycombinator.com/item?id=50952276",
         "date": "il y a 2 j"
       },
@@ -198,20 +208,10 @@
         "titleOriginal": "Ask HN: What are your predictions for 2027?",
         "url": "https://news.ycombinator.com/item?id=50977627",
         "source": "news.ycombinator.com",
-        "score": 293,
-        "comments": 700,
+        "score": 390,
+        "comments": 917,
         "hnUrl": "https://news.ycombinator.com/item?id=50977627",
-        "date": "il y a 7 h"
-      },
-      {
-        "title": "Le Load Choker : une invention australienne qui rend l’arrimage plus rapide et plus sûr",
-        "titleOriginal": "The Load Choker: An Australian Invention That Makes Tie-Down Faster and Safer",
-        "url": "https://www.core77.com/posts/145995/The-Load-Choker-An-Australian-Invention-That-Makes-Tie-Down-Faster-and-Safer",
-        "source": "core77.com",
-        "score": 86,
-        "comments": 17,
-        "hnUrl": "https://news.ycombinator.com/item?id=50935846",
-        "date": "il y a 3 j"
+        "date": "il y a 10 h"
       }
     ]
   },
