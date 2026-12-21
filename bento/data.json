@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T01:56:57.206Z",
+  "updatedAt": "2026-12-21T08:25:04.638Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
@@ -7,32 +7,32 @@
       "feelsLike": 5,
       "code": 3,
       "wind": 7,
-      "humidity": 95
+      "humidity": 94
     },
     "forecast": [
       {
         "date": "2026-12-21",
-        "code": 61,
+        "code": 80,
         "tmax": 9,
         "tmin": 6
       },
       {
         "date": "2026-12-22",
-        "code": 80,
-        "tmax": 7,
-        "tmin": 4
+        "code": 61,
+        "tmax": 8,
+        "tmin": 3
       },
       {
         "date": "2026-12-23",
         "code": 61,
-        "tmax": 8,
+        "tmax": 7,
         "tmin": 3
       },
       {
         "date": "2026-12-24",
         "code": 80,
         "tmax": 11,
-        "tmin": 8
+        "tmin": 7
       }
     ]
   },
@@ -52,6 +52,15 @@
   "youtube": {
     "videos": [
       {
+        "title": "ACCUSÉ D'ÊTRE UN FLIC RIPOU : IL RACONTE SA PREMIÈRE NUIT EN PRISON",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "sx550lwBy1o",
+        "thumbnail": "https://i.ytimg.com/vi/sx550lwBy1o/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=sx550lwBy1o",
+        "publishedAt": "2026-12-21T08:00:37+00:00"
+      },
+      {
         "title": "Une rencontre a changé mes plans à Hong Kong",
         "channel": "Ramy",
         "channelHandle": "SneakyRamy",
@@ -68,15 +77,6 @@
         "thumbnail": "https://i.ytimg.com/vi/tVf9nduhIn0/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=tVf9nduhIn0",
         "publishedAt": "2026-12-20T17:00:19+00:00"
-      },
-      {
-        "title": "FLIC CORROMPU : MENACÉ EN PRISON, SAMY NACERI LUI SAUVE LA MISE",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "kL0JQnmbk7c",
-        "thumbnail": "https://i.ytimg.com/vi/kL0JQnmbk7c/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=kL0JQnmbk7c",
-        "publishedAt": "2026-12-20T14:00:05+00:00"
       },
       {
         "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
@@ -178,77 +178,185 @@
         "titleOriginal": "I got a live feed of everyone's Gemini chat titles",
         "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
         "source": "paul.koeck.dev",
-        "score": 474,
-        "comments": 148,
+        "score": 724,
+        "comments": 182,
         "hnUrl": "https://news.ycombinator.com/item?id=50980867",
-        "date": "il y a 6 h"
+        "date": "il y a 12 h"
       },
       {
         "title": "La loi japonaise sur les smartphones un an après : baisse des frais liés aux applications, 4 % des utilisateurs ont changé de navigateur ou de moteur de recherche",
         "titleOriginal": "Japan's smartphone act at one year: app fees fall, 4% switched browser or search",
         "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
         "source": "tokyobrief.com",
-        "score": 38,
-        "comments": 8,
+        "score": 167,
+        "comments": 63,
         "hnUrl": "https://news.ycombinator.com/item?id=50983461",
-        "date": "il y a 1 h"
+        "date": "il y a 8 h"
       },
       {
-        "title": "Notes sur l’architecture du Mistral 5",
-        "titleOriginal": "Mistral 5 Architecture Notes",
-        "url": "https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html",
-        "source": "sebastianraschka.com",
-        "score": 351,
-        "comments": 45,
-        "hnUrl": "https://news.ycombinator.com/item?id=50952276",
-        "date": "il y a 2 j"
-      },
-      {
-        "title": "Question à HN : Quelles sont vos prédictions pour 2027 ?",
+        "title": "Demandez à HN : Quelles sont vos prédictions pour 2027 ?",
         "titleOriginal": "Ask HN: What are your predictions for 2027?",
         "url": "https://news.ycombinator.com/item?id=50977627",
         "source": "news.ycombinator.com",
-        "score": 390,
-        "comments": 917,
+        "score": 534,
+        "comments": 1127,
         "hnUrl": "https://news.ycombinator.com/item?id=50977627",
-        "date": "il y a 10 h"
+        "date": "il y a 17 h"
+      },
+      {
+        "title": "Anthropic pour empêcher Claude d’être utilisé pour pré-entraîner de nouveaux modèles d’IA",
+        "titleOriginal": "Anthropic to block Claude from being used to pretrain new AI models",
+        "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+        "source": "cnbc.com",
+        "score": 502,
+        "comments": 100,
+        "hnUrl": "https://news.ycombinator.com/item?id=50984048",
+        "date": "il y a 6 h"
       }
     ]
   },
   "nba": {
     "isPlayoffs": false,
-    "resultsDate": "20261219",
+    "resultsDate": "20261220",
     "results": [
       {
-        "id": "401910145",
-        "date": "2026-12-19T23:00Z",
+        "id": "401910149",
+        "date": "2026-12-20T20:00Z",
         "isPlayoff": false,
         "state": "post",
-        "statusShort": "Final/OT",
+        "statusShort": "Final",
         "completed": true,
         "home": {
-          "id": "30",
-          "abbr": "CHA",
-          "name": "Hornets",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cha.png",
+          "id": "17",
+          "abbr": "BKN",
+          "name": "Nets",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bkn.png",
+          "score": 105,
+          "record": "10-18",
+          "winner": true
+        },
+        "away": {
+          "id": "27",
+          "abbr": "WSH",
+          "name": "Wizards",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/wsh.png",
+          "score": 102,
+          "record": "10-19",
+          "winner": false
+        },
+        "series": null
+      },
+      {
+        "id": "401910150",
+        "date": "2026-12-20T20:30Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "28",
+          "abbr": "TOR",
+          "name": "Raptors",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/tor.png",
           "score": 108,
-          "record": "9-18",
+          "record": "12-16",
+          "winner": true
+        },
+        "away": {
+          "id": "10",
+          "abbr": "HOU",
+          "name": "Rockets",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/hou.png",
+          "score": 106,
+          "record": "21-8",
+          "winner": false
+        },
+        "series": null
+      },
+      {
+        "id": "401910151",
+        "date": "2026-12-20T21:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "29",
+          "abbr": "MEM",
+          "name": "Grizzlies",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mem.png",
+          "score": 96,
+          "record": "19-11",
           "winner": false
         },
         "away": {
-          "id": "22",
-          "abbr": "POR",
-          "name": "Trail Blazers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/por.png",
-          "score": 119,
-          "record": "17-11",
+          "id": "21",
+          "abbr": "PHX",
+          "name": "Suns",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/phx.png",
+          "score": 105,
+          "record": "14-14",
           "winner": true
         },
         "series": null
       },
       {
-        "id": "401910146",
-        "date": "2026-12-20T00:00Z",
+        "id": "401910152",
+        "date": "2026-12-20T23:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "5",
+          "abbr": "CLE",
+          "name": "Cavaliers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/cle.png",
+          "score": 119,
+          "record": "12-17",
+          "winner": true
+        },
+        "away": {
+          "id": "26",
+          "abbr": "UTAH",
+          "name": "Jazz",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/utah.png",
+          "score": 115,
+          "record": "7-23",
+          "winner": false
+        },
+        "series": null
+      },
+      {
+        "id": "401910153",
+        "date": "2026-12-20T23:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "14",
+          "abbr": "MIA",
+          "name": "Heat",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mia.png",
+          "score": 119,
+          "record": "19-9",
+          "winner": true
+        },
+        "away": {
+          "id": "23",
+          "abbr": "SAC",
+          "name": "Kings",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sac.png",
+          "score": 107,
+          "record": "4-23",
+          "winner": false
+        },
+        "series": null
+      },
+      {
+        "id": "401910154",
+        "date": "2026-12-21T00:00Z",
         "isPlayoff": false,
         "state": "post",
         "statusShort": "Final",
@@ -258,71 +366,125 @@
           "abbr": "ATL",
           "name": "Hawks",
           "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/atl.png",
-          "score": 99,
-          "record": "17-10",
-          "winner": true
+          "score": 110,
+          "record": "17-11",
+          "winner": false
         },
         "away": {
-          "id": "19",
-          "abbr": "ORL",
-          "name": "Magic",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/orl.png",
-          "score": 91,
-          "record": "14-13",
-          "winner": false
+          "id": "25",
+          "abbr": "OKC",
+          "name": "Thunder",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/okc.png",
+          "score": 120,
+          "record": "15-13",
+          "winner": true
         },
         "series": null
       },
       {
-        "id": "401910147",
-        "date": "2026-12-20T01:00Z",
+        "id": "401910155",
+        "date": "2026-12-21T00:00Z",
         "isPlayoff": false,
         "state": "post",
         "statusShort": "Final",
         "completed": true,
         "home": {
-          "id": "6",
-          "abbr": "DAL",
-          "name": "Mavericks",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/dal.png",
-          "score": 128,
-          "record": "16-11",
+          "id": "3",
+          "abbr": "NO",
+          "name": "Pelicans",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/no.png",
+          "score": 96,
+          "record": "8-22",
+          "winner": false
+        },
+        "away": {
+          "id": "24",
+          "abbr": "SA",
+          "name": "Spurs",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/sa.png",
+          "score": 109,
+          "record": "24-6",
+          "winner": true
+        },
+        "series": null
+      },
+      {
+        "id": "401910156",
+        "date": "2026-12-21T01:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "2",
+          "abbr": "BOS",
+          "name": "Celtics",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/bos.png",
+          "score": 118,
+          "record": "21-8",
           "winner": true
         },
         "away": {
-          "id": "4",
-          "abbr": "CHI",
-          "name": "Bulls",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/chi.png",
-          "score": 107,
+          "id": "8",
+          "abbr": "DET",
+          "name": "Pistons",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/det.png",
+          "score": 115,
+          "record": "16-12",
+          "winner": false
+        },
+        "series": null
+      },
+      {
+        "id": "401910157",
+        "date": "2026-12-21T01:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "15",
+          "abbr": "MIL",
+          "name": "Bucks",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/mil.png",
+          "score": 101,
+          "record": "5-25",
+          "winner": false
+        },
+        "away": {
+          "id": "9",
+          "abbr": "GS",
+          "name": "Warriors",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/gs.png",
+          "score": 116,
+          "record": "15-13",
+          "winner": true
+        },
+        "series": null
+      },
+      {
+        "id": "401910158",
+        "date": "2026-12-21T03:00Z",
+        "isPlayoff": false,
+        "state": "post",
+        "statusShort": "Final",
+        "completed": true,
+        "home": {
+          "id": "12",
+          "abbr": "LAC",
+          "name": "Clippers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lac.png",
+          "score": 124,
+          "record": "5-22",
+          "winner": false
+        },
+        "away": {
+          "id": "11",
+          "abbr": "IND",
+          "name": "Pacers",
+          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/ind.png",
+          "score": 132,
           "record": "12-16",
-          "winner": false
-        },
-        "series": null
-      },
-      {
-        "id": "401910148",
-        "date": "2026-12-20T02:00Z",
-        "isPlayoff": false,
-        "state": "post",
-        "statusShort": "Final",
-        "completed": true,
-        "home": {
-          "id": "7",
-          "abbr": "DEN",
-          "name": "Nuggets",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/den.png",
-          "score": 106,
-          "record": "14-12",
-          "winner": false
-        },
-        "away": {
-          "id": "13",
-          "abbr": "LAL",
-          "name": "Lakers",
-          "logo": "https://a.espncdn.com/i/teamlogos/nba/500/scoreboard/lal.png",
-          "score": 114,
-          "record": "22-6",
           "winner": true
         },
         "series": null
