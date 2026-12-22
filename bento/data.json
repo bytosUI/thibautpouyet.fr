@@ -1,37 +1,37 @@
 {
-  "updatedAt": "2026-12-21T18:04:03.800Z",
+  "updatedAt": "2026-12-22T00:55:14.574Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 7,
-      "feelsLike": 4,
-      "code": 3,
-      "wind": 12,
+      "temp": 6,
+      "feelsLike": 3,
+      "code": 61,
+      "wind": 14,
       "humidity": 90
     },
     "forecast": [
       {
-        "date": "2026-12-21",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 6
-      },
-      {
         "date": "2026-12-22",
         "code": 61,
-        "tmax": 7,
-        "tmin": 6
+        "tmax": 8,
+        "tmin": 5
       },
       {
         "date": "2026-12-23",
         "code": 61,
         "tmax": 8,
-        "tmin": 4
+        "tmin": 3
       },
       {
         "date": "2026-12-24",
         "code": 3,
         "tmax": 8,
+        "tmin": 7
+      },
+      {
+        "date": "2026-12-25",
+        "code": 3,
+        "tmax": 10,
         "tmin": 7
       }
     ]
@@ -52,13 +52,13 @@
   "youtube": {
     "videos": [
       {
-        "title": "Révéler ton vote ou ton salaire ? 🤔",
+        "title": "Elle doit choisir qui va vivre 😨",
         "channel": "SQUEEZIE",
         "channelHandle": "Squeezie",
-        "videoId": "jW6hrQT5zzc",
-        "thumbnail": "https://i.ytimg.com/vi/jW6hrQT5zzc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jW6hrQT5zzc",
-        "publishedAt": "2026-12-21T17:49:42+00:00"
+        "videoId": "imCIrxzSiPE",
+        "thumbnail": "https://i.ytimg.com/vi/imCIrxzSiPE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=imCIrxzSiPE",
+        "publishedAt": "2026-12-21T21:56:28+00:00"
       },
       {
         "title": "18 ans au même poste : le déclic qui l'a fait bouger",
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Pi Roam",
-        "titleOriginal": "Pi Roam",
-        "url": "https://pi.dev/roam",
-        "source": "pi.dev",
-        "score": 159,
-        "comments": 41,
-        "hnUrl": "https://news.ycombinator.com/item?id=50993391",
-        "date": "il y a 58 min"
+        "title": "Opus 5.6 ne peut pas écrire un tokeniseur",
+        "titleOriginal": "Opus 5.6 can't write a tokenizer",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "source": "claude.ai",
+        "score": 441,
+        "comments": 131,
+        "hnUrl": "https://news.ycombinator.com/item?id=50999227",
+        "date": "il y a 1 h"
       },
       {
-        "title": "4 000 compétences d'agents malveillants sur skills.sh livrent un logiciel de vol d'informations Windows",
-        "titleOriginal": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
-        "source": "research.jfrog.com",
-        "score": 119,
-        "comments": 39,
-        "hnUrl": "https://news.ycombinator.com/item?id=50992330",
-        "date": "il y a 2 h"
+        "title": "Opus 5.6 et Sonnet 5.6",
+        "titleOriginal": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "source": "anthropic.com",
+        "score": 937,
+        "comments": 1114,
+        "hnUrl": "https://news.ycombinator.com/item?id=50995718",
+        "date": "il y a 5 h"
       },
       {
-        "title": "GPT‑Ada aide les physiciens à progresser sur des problèmes vieux de plusieurs décennies",
-        "titleOriginal": "GPT‑Ada helps physicists make progress on decades-old problems",
-        "url": "https://openai.com/index/gpt-ada-physics/",
-        "source": "openai.com",
-        "score": 233,
-        "comments": 64,
-        "hnUrl": "https://news.ycombinator.com/item?id=50990663",
+        "title": "N’annulez pas vos abonnements, rendez vos traces open source",
+        "titleOriginal": "Don't cancel your subscriptions, open-source your traces",
+        "url": "https://www.jonat.li/writing/share-your-traces",
+        "source": "jonat.li",
+        "score": 557,
+        "comments": 131,
+        "hnUrl": "https://news.ycombinator.com/item?id=50997088",
         "date": "il y a 4 h"
       },
       {
-        "title": "L'anti-singularité",
-        "titleOriginal": "The Anti-Singularity",
-        "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-        "source": "math.columbia.edu",
-        "score": 139,
-        "comments": 62,
-        "hnUrl": "https://news.ycombinator.com/item?id=50991498",
-        "date": "il y a 3 h"
+        "title": "Téléchargez vos journaux d'agent pour accélérer la recherche sur les LLM open source",
+        "titleOriginal": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
+        "source": "commontraces.org",
+        "score": 367,
+        "comments": 43,
+        "hnUrl": "https://news.ycombinator.com/item?id=50996047",
+        "date": "il y a 5 h"
       }
     ]
   },
