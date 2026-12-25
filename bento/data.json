@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-25T01:00:39.834Z",
+  "updatedAt": "2026-12-25T07:51:45.253Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 9,
-      "feelsLike": 7,
-      "code": 3,
-      "wind": 12,
-      "humidity": 89
+      "feelsLike": 8,
+      "code": 53,
+      "wind": 10,
+      "humidity": 95
     },
     "forecast": [
       {
@@ -18,21 +18,21 @@
       },
       {
         "date": "2026-12-26",
-        "code": 3,
-        "tmax": 11,
-        "tmin": 9
+        "code": 51,
+        "tmax": 10,
+        "tmin": 8
       },
       {
         "date": "2026-12-27",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 3
+        "code": 80,
+        "tmax": 8,
+        "tmin": 4
       },
       {
         "date": "2026-12-28",
         "code": 61,
-        "tmax": 8,
-        "tmin": 3
+        "tmax": 10,
+        "tmin": 4
       }
     ]
   },
@@ -52,60 +52,6 @@
   "youtube": {
     "videos": [
       {
-        "title": "« C'est quoi l'avantage d'être sourd ? »",
-        "channel": "Darons du Biz",
-        "channelHandle": "DaronsduBiz",
-        "videoId": "RqjV8pYBJC0",
-        "thumbnail": "https://i.ytimg.com/vi/RqjV8pYBJC0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=RqjV8pYBJC0",
-        "publishedAt": "2026-12-24T17:00:31+00:00"
-      },
-      {
-        "title": "JULIA DE FUNÈS : \"ON NE PEUT PLUS DÉBATTRE SANS SE FAIRE TRAITER DE RACISTE OU DE SEXISTE\"",
-        "channel": "LEGEND",
-        "channelHandle": "legendmedia",
-        "videoId": "KiuUoy2y9aw",
-        "thumbnail": "https://i.ytimg.com/vi/KiuUoy2y9aw/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=KiuUoy2y9aw",
-        "publishedAt": "2026-12-24T16:00:07+00:00"
-      },
-      {
-        "title": "INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?",
-        "channel": "Silicon Carne 🌶️",
-        "channelHandle": "siliconcarnepod",
-        "videoId": "jRnnzd_s3d0",
-        "thumbnail": "https://i.ytimg.com/vi/jRnnzd_s3d0/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=jRnnzd_s3d0",
-        "publishedAt": "2026-12-23T17:00:08+00:00"
-      },
-      {
-        "title": "IS IT CONNU IN FRANCE ? feat Jack Black et Karen Gillan (David a rencontré son idole)",
-        "channel": "Mcfly et Carlito",
-        "channelHandle": "LeFatShow",
-        "videoId": "B-J2obREFEI",
-        "thumbnail": "https://i.ytimg.com/vi/B-J2obREFEI/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=B-J2obREFEI",
-        "publishedAt": "2026-12-23T16:25:24+00:00"
-      },
-      {
-        "title": "Ils ont réussi à se piéger tout seuls 💀",
-        "channel": "SQUEEZIE",
-        "channelHandle": "Squeezie",
-        "videoId": "ktRwRaGoNUc",
-        "thumbnail": "https://i.ytimg.com/vi/ktRwRaGoNUc/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=ktRwRaGoNUc",
-        "publishedAt": "2026-12-22T07:00:09+00:00"
-      },
-      {
-        "title": "Une rencontre a changé mes plans à Hong Kong",
-        "channel": "Ramy",
-        "channelHandle": "SneakyRamy",
-        "videoId": "s-tsDJWVglU",
-        "thumbnail": "https://i.ytimg.com/vi/s-tsDJWVglU/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=s-tsDJWVglU",
-        "publishedAt": "2026-12-20T17:00:35+00:00"
-      },
-      {
         "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
         "channel": "Rachel & Emilien - Rénovation",
         "channelHandle": "racheletemilien",
@@ -113,15 +59,6 @@
         "thumbnail": "https://i.ytimg.com/vi/GRWlpzUIfeE/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=GRWlpzUIfeE",
         "publishedAt": "2026-12-20T09:37:53+00:00"
-      },
-      {
-        "title": "On apporte un bain nordique dans ma maison perdue dans les bois",
-        "channel": "17h17",
-        "channelHandle": "17heures17",
-        "videoId": "bvBEkkORcAo",
-        "thumbnail": "https://i.ytimg.com/vi/bvBEkkORcAo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=bvBEkkORcAo",
-        "publishedAt": "2026-12-13T16:17:35+00:00"
       },
       {
         "title": "Rénovation complète du salon après 50 ans sans travaux",
@@ -174,44 +111,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Open-source AI backers are organizing for a Washington fight",
+        "title": "Les partisans de l’IA open source s’organisent pour une bataille à Washington",
         "titleOriginal": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
         "source": "semafor.com",
-        "score": 939,
-        "comments": 344,
+        "score": 1442,
+        "comments": 502,
         "hnUrl": "https://news.ycombinator.com/item?id=51027595",
         "date": "hier"
       },
       {
-        "title": "Getting Started with Open Models",
+        "title": "Opus avait silencieusement supprimé les séquences protéiques complètes de nos données de mutation SFT",
+        "titleOriginal": "Opus had silently removed full protein sequences from our mutation SFT data",
+        "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
+        "source": "twitter.com",
+        "score": 298,
+        "comments": 87,
+        "hnUrl": "https://news.ycombinator.com/item?id=51046440",
+        "date": "il y a 2 h"
+      },
+      {
+        "title": "Nouveautés de Ruby 4.1",
+        "titleOriginal": "What's New in Ruby 4.1",
+        "url": "https://nithinbekal.com/posts/ruby-4-1/",
+        "source": "nithinbekal.com",
+        "score": 117,
+        "comments": 40,
+        "hnUrl": "https://news.ycombinator.com/item?id=51045612",
+        "date": "il y a 4 h"
+      },
+      {
+        "title": "Premiers pas avec les modèles ouverts",
         "titleOriginal": "Getting Started with Open Models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "source": "gist.github.com",
-        "score": 636,
-        "comments": 88,
+        "score": 962,
+        "comments": 138,
         "hnUrl": "https://news.ycombinator.com/item?id=50991550",
         "date": "il y a 3 j"
-      },
-      {
-        "title": "Backdoor in upstream anacron since Dec 2025",
-        "titleOriginal": "Backdoor in upstream anacron since Dec 2025",
-        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-        "source": "openwall.com",
-        "score": 275,
-        "comments": 59,
-        "hnUrl": "https://news.ycombinator.com/item?id=51041924",
-        "date": "il y a 5 h"
-      },
-      {
-        "title": "A full 0-click AirDrop chain from a TLS bug",
-        "titleOriginal": "A full 0-click AirDrop chain from a TLS bug",
-        "url": "https://calif.io/research/airdrop",
-        "source": "calif.io",
-        "score": 105,
-        "comments": 26,
-        "hnUrl": "https://news.ycombinator.com/item?id=51043148",
-        "date": "il y a 3 h"
       }
     ]
   },
