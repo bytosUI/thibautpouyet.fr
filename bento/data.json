@@ -1,21 +1,15 @@
 {
-  "updatedAt": "2026-12-24T20:45:39.124Z",
+  "updatedAt": "2026-12-25T01:00:39.834Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 9,
-      "feelsLike": 6,
-      "code": 61,
-      "wind": 15,
-      "humidity": 88
+      "feelsLike": 7,
+      "code": 3,
+      "wind": 12,
+      "humidity": 89
     },
     "forecast": [
-      {
-        "date": "2026-12-24",
-        "code": 80,
-        "tmax": 10,
-        "tmin": 8
-      },
       {
         "date": "2026-12-25",
         "code": 61,
@@ -26,11 +20,17 @@
         "date": "2026-12-26",
         "code": 3,
         "tmax": 11,
-        "tmin": 8
+        "tmin": 9
       },
       {
         "date": "2026-12-27",
-        "code": 80,
+        "code": 61,
+        "tmax": 9,
+        "tmin": 3
+      },
+      {
+        "date": "2026-12-28",
+        "code": 61,
         "tmax": 8,
         "tmin": 3
       }
@@ -166,7 +166,7 @@
       {
         "repo": "bytosUI/thibautpouyet.fr",
         "message": "Optimize NBA hub: cache-buster, memoization, dedup",
-        "time": "il y a 33 sem",
+        "time": "il y a 34 sem",
         "url": "https://github.com/bytosUI/thibautpouyet.fr/commit/7240e8bd5d20d76c4bb736967d0c1298f3edebcc"
       }
     ]
@@ -174,43 +174,43 @@
   "hackernews": {
     "items": [
       {
-        "title": "Les partisans de l’IA open source s’organisent pour une bataille à Washington",
+        "title": "Open-source AI backers are organizing for a Washington fight",
         "titleOriginal": "Open-source AI backers are organizing for a Washington fight",
         "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
         "source": "semafor.com",
-        "score": 462,
-        "comments": 196,
+        "score": 939,
+        "comments": 344,
         "hnUrl": "https://news.ycombinator.com/item?id=51027595",
         "date": "hier"
       },
       {
-        "title": "Premiers pas avec les modèles ouverts",
+        "title": "Getting Started with Open Models",
         "titleOriginal": "Getting Started with Open Models",
         "url": "https://gist.github.com/abalashov/8d0dcc9f036381b235c0e229541b78c0",
         "source": "gist.github.com",
-        "score": 222,
-        "comments": 27,
+        "score": 636,
+        "comments": 88,
         "hnUrl": "https://news.ycombinator.com/item?id=50991550",
         "date": "il y a 3 j"
       },
       {
-        "title": "Un Hackintosh Arm avec un pilote Metal pour les GPU AMD RDNA3",
-        "titleOriginal": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-        "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-        "source": "jeffgeerling.com",
-        "score": 316,
-        "comments": 142,
-        "hnUrl": "https://news.ycombinator.com/item?id=51039008",
+        "title": "Backdoor in upstream anacron since Dec 2025",
+        "titleOriginal": "Backdoor in upstream anacron since Dec 2025",
+        "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+        "source": "openwall.com",
+        "score": 275,
+        "comments": 59,
+        "hnUrl": "https://news.ycombinator.com/item?id=51041924",
         "date": "il y a 5 h"
       },
       {
-        "title": "La station de la CIA au Mexique : les derniers secrets des dossiers sur l'assassinat de JFK",
-        "titleOriginal": "The CIA Station in Mexico: The Last JFK Assassination Records Secrets",
-        "url": "https://nsarchive.gwu.edu/briefing-book/intelligence-mexico/2026-10-01/cia-station-mexico-last-jfk-assassination-records",
-        "source": "nsarchive.gwu.edu",
-        "score": 118,
-        "comments": 46,
-        "hnUrl": "https://news.ycombinator.com/item?id=51040075",
+        "title": "A full 0-click AirDrop chain from a TLS bug",
+        "titleOriginal": "A full 0-click AirDrop chain from a TLS bug",
+        "url": "https://calif.io/research/airdrop",
+        "source": "calif.io",
+        "score": 105,
+        "comments": 26,
+        "hnUrl": "https://news.ycombinator.com/item?id=51043148",
         "date": "il y a 3 h"
       }
     ]
