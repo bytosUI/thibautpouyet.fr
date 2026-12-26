@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T13:56:08.012Z",
+  "updatedAt": "2026-12-26T18:37:25.052Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 8,
-      "feelsLike": 5,
+      "temp": 7,
+      "feelsLike": 4,
       "code": 3,
-      "wind": 12,
-      "humidity": 87
+      "wind": 15,
+      "humidity": 90
     },
     "forecast": [
       {
@@ -20,17 +20,17 @@
         "date": "2026-12-27",
         "code": 61,
         "tmax": 9,
-        "tmin": 6
+        "tmin": 5
       },
       {
         "date": "2026-12-28",
         "code": 80,
-        "tmax": 12,
+        "tmax": 11,
         "tmin": 7
       },
       {
         "date": "2026-12-29",
-        "code": 80,
+        "code": 61,
         "tmax": 8,
         "tmin": 6
       }
@@ -52,22 +52,22 @@
   "youtube": {
     "videos": [
       {
-        "title": "YouTubeur, il interdit les réseaux sociaux à ses enfants",
+        "title": "« Les aides sociales, c'est une façon de vous endormir »",
         "channel": "Darons du Biz",
         "channelHandle": "DaronsduBiz",
-        "videoId": "L3CeRrW45RM",
-        "thumbnail": "https://i.ytimg.com/vi/L3CeRrW45RM/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=L3CeRrW45RM",
-        "publishedAt": "2026-12-26T09:00:13+00:00"
+        "videoId": "v0098V0cUc0",
+        "thumbnail": "https://i.ytimg.com/vi/v0098V0cUc0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=v0098V0cUc0",
+        "publishedAt": "2026-12-26T17:00:38+00:00"
       },
       {
-        "title": "COUPLE BDSM : SON FANTASME ? ÊTRE HUMILIÉE",
+        "title": "SYLVAIN DURIF : \"MES ENFANTS M'ONT TOURNÉ LE DOS\"",
         "channel": "LEGEND",
         "channelHandle": "legendmedia",
-        "videoId": "TTKXlXh-hqo",
-        "thumbnail": "https://i.ytimg.com/vi/TTKXlXh-hqo/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=TTKXlXh-hqo",
-        "publishedAt": "2026-12-26T08:00:35+00:00"
+        "videoId": "q3R9Y0VSrNo",
+        "thumbnail": "https://i.ytimg.com/vi/q3R9Y0VSrNo/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=q3R9Y0VSrNo",
+        "publishedAt": "2026-12-26T16:00:00+00:00"
       },
       {
         "title": "Entrée/Plat/Dessert Avec BEN plg (et 3 chansons en live ! 🎵)",
@@ -174,43 +174,43 @@
   "hackernews": {
     "items": [
       {
-        "title": "Show HN : Écrans tactiles pour Home Assistant – esphome / lvgl",
-        "titleOriginal": "Show HN: Touch screens for Home Assistant – esphome / lvgl",
-        "url": "https://github.com/MaxGramser/homeassistant_espscreen",
-        "source": "github.com",
-        "score": 115,
-        "comments": 21,
-        "hnUrl": "https://news.ycombinator.com/item?id=51059526",
+        "title": "L’IA de pointe arrive dans des modèles ouverts de la taille d’un ordinateur portable environ 11 mois plus tard",
+        "titleOriginal": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+        "source": "epoch.ai",
+        "score": 284,
+        "comments": 118,
+        "hnUrl": "https://news.ycombinator.com/item?id=51062875",
+        "date": "il y a 2 h"
+      },
+      {
+        "title": "Tout le monde construit quelque chose et personne n’utilise rien",
+        "titleOriginal": "Everyone is building something and no one is using anything",
+        "url": "https://news.ycombinator.com/item?id=51061881",
+        "source": "news.ycombinator.com",
+        "score": 557,
+        "comments": 395,
+        "hnUrl": "https://news.ycombinator.com/item?id=51061881",
         "date": "il y a 3 h"
       },
       {
-        "title": "Une alternative plus simple et plus rapide à Nix",
-        "titleOriginal": "Simpler, Faster, Alternative to Nix",
-        "url": "https://namios.dev/#",
-        "source": "namios.dev",
-        "score": 41,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=51060641",
-        "date": "il y a 47 min"
+        "title": "Interruption du service Blackboard à l’échelle mondiale en raison d’un incident de sécurité",
+        "titleOriginal": "Global Blackboard service outage due to security incident",
+        "url": "https://status.blackboard.com/incidents/c35ypdd8l8zq",
+        "source": "status.blackboard.com",
+        "score": 66,
+        "comments": 18,
+        "hnUrl": "https://news.ycombinator.com/item?id=51062716",
+        "date": "il y a 2 h"
       },
       {
-        "title": "Freenet 1.0",
-        "titleOriginal": "Freenet 1.0",
-        "url": "https://freenet.org/about/news/freenet-1-0/",
-        "source": "freenet.org",
-        "score": 1264,
-        "comments": 442,
-        "hnUrl": "https://news.ycombinator.com/item?id=51052051",
-        "date": "il y a 19 h"
-      },
-      {
-        "title": "Question à HN : Quels livres de fiction avez-vous lus en 2026 ?",
-        "titleOriginal": "Ask HN: What fiction books have you been reading in 2026?",
-        "url": "https://news.ycombinator.com/item?id=51053147",
-        "source": "news.ycombinator.com",
-        "score": 496,
-        "comments": 738,
-        "hnUrl": "https://news.ycombinator.com/item?id=51053147",
+        "title": "Une pilule conçue pour éliminer les métaux radioactifs bien tolérée lors du premier essai sur l'homme",
+        "titleOriginal": "Pill designed to remove radioactive metals well tolerated in first human trial",
+        "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
+        "source": "michiganmedicine.org",
+        "score": 35,
+        "comments": 1,
+        "hnUrl": "https://news.ycombinator.com/item?id=51055663",
         "date": "il y a 18 h"
       }
     ]
