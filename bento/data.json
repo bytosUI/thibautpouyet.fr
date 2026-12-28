@@ -1,32 +1,32 @@
 {
-  "updatedAt": "2026-12-28T07:15:57.529Z",
+  "updatedAt": "2026-12-28T18:00:22.880Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 9,
-      "feelsLike": 6,
-      "code": 3,
-      "wind": 16,
-      "humidity": 88
+      "feelsLike": 7,
+      "code": 61,
+      "wind": 11,
+      "humidity": 87
     },
     "forecast": [
       {
         "date": "2026-12-28",
         "code": 61,
         "tmax": 11,
-        "tmin": 7
+        "tmin": 8
       },
       {
         "date": "2026-12-29",
         "code": 61,
         "tmax": 9,
-        "tmin": 7
+        "tmin": 6
       },
       {
         "date": "2026-12-30",
         "code": 61,
         "tmax": 9,
-        "tmin": 8
+        "tmin": 7
       },
       {
         "date": "2026-12-31",
@@ -52,6 +52,51 @@
   "youtube": {
     "videos": [
       {
+        "title": "CAMÉRA CACHÉE : ELLE RÉUSSIT À FAIRE CROIRE À SA VICTIME QU’ELLE PEUT VOYAGER DANS LE TEMPS",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "YhPb9cxTJ8U",
+        "thumbnail": "https://i.ytimg.com/vi/YhPb9cxTJ8U/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=YhPb9cxTJ8U",
+        "publishedAt": "2026-12-28T16:00:27+00:00"
+      },
+      {
+        "title": "Pourquoi il ne faut pas dire « sourd et muet »",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "LRCvlq3QgZ8",
+        "thumbnail": "https://i.ytimg.com/vi/LRCvlq3QgZ8/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=LRCvlq3QgZ8",
+        "publishedAt": "2026-12-28T10:26:58+00:00"
+      },
+      {
+        "title": "Après des mois sans douche… enfin un bain dans la foret.",
+        "channel": "17h17",
+        "channelHandle": "17heures17",
+        "videoId": "kfugdQjc-NI",
+        "thumbnail": "https://i.ytimg.com/vi/kfugdQjc-NI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kfugdQjc-NI",
+        "publishedAt": "2026-12-27T16:17:20+00:00"
+      },
+      {
+        "title": "Entrée/Plat/Dessert Avec BEN plg (et 3 chansons en live ! 🎵)",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "g11U_rsFViE",
+        "thumbnail": "https://i.ytimg.com/vi/g11U_rsFViE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=g11U_rsFViE",
+        "publishedAt": "2026-12-25T16:22:10+00:00"
+      },
+      {
+        "title": "INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "jRnnzd_s3d0",
+        "thumbnail": "https://i.ytimg.com/vi/jRnnzd_s3d0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jRnnzd_s3d0",
+        "publishedAt": "2026-12-23T17:00:08+00:00"
+      },
+      {
         "title": "Ils ont réussi à se piéger tout seuls 💀",
         "channel": "SQUEEZIE",
         "channelHandle": "Squeezie",
@@ -59,6 +104,33 @@
         "thumbnail": "https://i.ytimg.com/vi/ktRwRaGoNUc/hqdefault.jpg",
         "url": "https://www.youtube.com/watch?v=ktRwRaGoNUc",
         "publishedAt": "2026-12-22T07:00:09+00:00"
+      },
+      {
+        "title": "Une rencontre a changé mes plans à Hong Kong",
+        "channel": "Ramy",
+        "channelHandle": "SneakyRamy",
+        "videoId": "s-tsDJWVglU",
+        "thumbnail": "https://i.ytimg.com/vi/s-tsDJWVglU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=s-tsDJWVglU",
+        "publishedAt": "2026-12-20T17:00:35+00:00"
+      },
+      {
+        "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "GRWlpzUIfeE",
+        "thumbnail": "https://i.ytimg.com/vi/GRWlpzUIfeE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GRWlpzUIfeE",
+        "publishedAt": "2026-12-20T09:37:53+00:00"
+      },
+      {
+        "title": "Rénovation complète du salon après 50 ans sans travaux",
+        "channel": "Paulygones",
+        "channelHandle": "Paulygones",
+        "videoId": "MUefDkgL5es",
+        "thumbnail": "https://i.ytimg.com/vi/MUefDkgL5es/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MUefDkgL5es",
+        "publishedAt": "2026-12-12T13:00:05+00:00"
       }
     ]
   },
@@ -102,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "L'écriture conduit à la réflexion",
-        "titleOriginal": "Writing Leads to Thinking",
-        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
-        "source": "historians.org",
-        "score": 204,
-        "comments": 45,
-        "hnUrl": "https://news.ycombinator.com/item?id=51081074",
+        "title": "Animation en pâte à modeler avec Three.js",
+        "titleOriginal": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
+        "source": "github.com",
+        "score": 132,
+        "comments": 27,
+        "hnUrl": "https://news.ycombinator.com/item?id=51090336",
+        "date": "il y a 1 h"
+      },
+      {
+        "title": "OpenSSH 10.7",
+        "titleOriginal": "OpenSSH 10.7",
+        "url": "https://www.openssh.org/releasenotes.html",
+        "source": "openssh.org",
+        "score": 345,
+        "comments": 82,
+        "hnUrl": "https://news.ycombinator.com/item?id=51087429",
         "date": "il y a 4 h"
       },
       {
-        "title": "M4 Max sur Linux : jusqu’à 2,8 fois plus d’autonomie",
-        "titleOriginal": "M4 Max on Linux: up to 2.8× the battery life",
-        "url": "https://axxzywastaken.github.io/aurora-feed/",
-        "source": "axxzywastaken.github.io",
-        "score": 392,
-        "comments": 209,
-        "hnUrl": "https://news.ycombinator.com/item?id=51080048",
-        "date": "il y a 6 h"
+        "title": "Une odyssée SpaceX : pirater le terminal utilisateur Starlink",
+        "titleOriginal": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
+        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
+        "source": "events.ccc.de",
+        "score": 158,
+        "comments": 21,
+        "hnUrl": "https://news.ycombinator.com/item?id=51086990",
+        "date": "il y a 4 h"
       },
       {
-        "title": "Remonter l’échelle, verrouiller l’avenir",
-        "titleOriginal": "Pulling up the ladder, locking down the future",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
-        "source": "joshstrange.com",
-        "score": 1351,
-        "comments": 588,
-        "hnUrl": "https://news.ycombinator.com/item?id=51074546",
-        "date": "il y a 16 h"
-      },
-      {
-        "title": "Les systèmes de l'Université de l'Arizona sont hors service à la suite d'un incident de cybersécurité",
-        "titleOriginal": "University of Arizona Systems Down After Cybersecurity Incident",
-        "url": "https://it.arizona.edu/incident",
-        "source": "it.arizona.edu",
-        "score": 62,
-        "comments": 5,
-        "hnUrl": "https://news.ycombinator.com/item?id=51081476",
-        "date": "il y a 3 h"
+        "title": "Violation majeure du registre officiel d’Ansible",
+        "titleOriginal": "Major Breach of Ansible's Official Registry",
+        "url": "https://lava.security/blog/ansible-galaxy-compromise",
+        "source": "lava.security",
+        "score": 22,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=51090466",
+        "date": "il y a 59 min"
       }
     ]
   },
