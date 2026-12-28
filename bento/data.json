@@ -1,26 +1,20 @@
 {
-  "updatedAt": "2026-12-27T20:51:51.277Z",
+  "updatedAt": "2026-12-28T00:29:45.120Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 7,
-      "feelsLike": 5,
+      "temp": 9,
+      "feelsLike": 6,
       "code": 3,
-      "wind": 7,
-      "humidity": 94
+      "wind": 14,
+      "humidity": 91
     },
     "forecast": [
       {
-        "date": "2026-12-27",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 7
-      },
-      {
         "date": "2026-12-28",
         "code": 61,
-        "tmax": 12,
-        "tmin": 6
+        "tmax": 11,
+        "tmin": 7
       },
       {
         "date": "2026-12-29",
@@ -31,8 +25,14 @@
       {
         "date": "2026-12-30",
         "code": 61,
-        "tmax": 8,
+        "tmax": 9,
         "tmin": 7
+      },
+      {
+        "date": "2026-12-31",
+        "code": 80,
+        "tmax": 8,
+        "tmin": 4
       }
     ]
   },
@@ -174,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "JSON Huang : un algorithme pour analyser du JSON sur des GPU",
-        "titleOriginal": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "url": "http://chunkofcoal.com/posts/gpu-json/",
-        "source": "chunkofcoal.com",
-        "score": 304,
-        "comments": 60,
-        "hnUrl": "https://news.ycombinator.com/item?id=51075712",
-        "date": "il y a 4 h"
-      },
-      {
         "title": "Retirer l’échelle, verrouiller l’avenir",
         "titleOriginal": "Pulling Up the Ladder, Locking Down the Future",
         "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "source": "joshstrange.com",
-        "score": 439,
-        "comments": 189,
+        "score": 921,
+        "comments": 421,
         "hnUrl": "https://news.ycombinator.com/item?id=51074546",
-        "date": "il y a 5 h"
+        "date": "il y a 9 h"
       },
       {
-        "title": "Les puces d'IA de Nvidia utilisent 6 à 9 % de la capacité EUV mondiale, contre 1 % en 2023",
-        "titleOriginal": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-        "source": "epoch.ai",
-        "score": 285,
-        "comments": 196,
-        "hnUrl": "https://news.ycombinator.com/item?id=51073598",
+        "title": "JSON Huang : un algorithme pour analyser du JSON sur des GPU",
+        "titleOriginal": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "source": "chunkofcoal.com",
+        "score": 430,
+        "comments": 83,
+        "hnUrl": "https://news.ycombinator.com/item?id=51075712",
         "date": "il y a 7 h"
+      },
+      {
+        "title": "Tout ce que je sais sur la géométrie tensorielle arithmétique",
+        "titleOriginal": "Everything I know about arithmetic tensor geometry",
+        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "source": "blog.sigfpe.com",
+        "score": 104,
+        "comments": 30,
+        "hnUrl": "https://news.ycombinator.com/item?id=51045308",
+        "date": "il y a 2 j"
       },
       {
         "title": "Nouvelles attaques par collision sur SHA-512",
         "titleOriginal": "New Collision Attacks on SHA-512",
         "url": "https://eprint.iacr.org/2026/3595",
         "source": "eprint.iacr.org",
-        "score": 463,
-        "comments": 151,
+        "score": 535,
+        "comments": 166,
         "hnUrl": "https://news.ycombinator.com/item?id=51072633",
-        "date": "il y a 9 h"
+        "date": "il y a 13 h"
       }
     ]
   },
