@@ -1,35 +1,35 @@
 {
-  "updatedAt": "2026-12-28T18:00:22.880Z",
+  "updatedAt": "2026-12-29T02:01:26.009Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 9,
-      "feelsLike": 7,
-      "code": 61,
-      "wind": 11,
+      "temp": 8,
+      "feelsLike": 6,
+      "code": 3,
+      "wind": 10,
       "humidity": 87
     },
     "forecast": [
       {
-        "date": "2026-12-28",
-        "code": 61,
-        "tmax": 11,
-        "tmin": 8
-      },
-      {
         "date": "2026-12-29",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 6
-      },
-      {
-        "date": "2026-12-30",
         "code": 61,
         "tmax": 9,
         "tmin": 7
       },
       {
+        "date": "2026-12-30",
+        "code": 80,
+        "tmax": 9,
+        "tmin": 8
+      },
+      {
         "date": "2026-12-31",
+        "code": 80,
+        "tmax": 8,
+        "tmin": 4
+      },
+      {
+        "date": "2027-01-01",
         "code": 80,
         "tmax": 8,
         "tmin": 4
@@ -52,13 +52,13 @@
   "youtube": {
     "videos": [
       {
-        "title": "CAMÉRA CACHÉE : ELLE RÉUSSIT À FAIRE CROIRE À SA VICTIME QU’ELLE PEUT VOYAGER DANS LE TEMPS",
+        "title": "ELLE CRÉE UNE FAUSSE SECTE POUR PIÉGER LE MARI DE SA CLIENTE PENDANT DES MOIS",
         "channel": "LEGEND",
         "channelHandle": "legendmedia",
-        "videoId": "YhPb9cxTJ8U",
-        "thumbnail": "https://i.ytimg.com/vi/YhPb9cxTJ8U/hqdefault.jpg",
-        "url": "https://www.youtube.com/watch?v=YhPb9cxTJ8U",
-        "publishedAt": "2026-12-28T16:00:27+00:00"
+        "videoId": "ab2D4Gtca7E",
+        "thumbnail": "https://i.ytimg.com/vi/ab2D4Gtca7E/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ab2D4Gtca7E",
+        "publishedAt": "2026-12-28T18:00:19+00:00"
       },
       {
         "title": "Pourquoi il ne faut pas dire « sourd et muet »",
@@ -178,40 +178,40 @@
         "titleOriginal": "Claymation with Three.js",
         "url": "https://github.com/fournarin/claymation",
         "source": "github.com",
-        "score": 132,
-        "comments": 27,
+        "score": 600,
+        "comments": 102,
         "hnUrl": "https://news.ycombinator.com/item?id=51090336",
-        "date": "il y a 1 h"
+        "date": "il y a 9 h"
       },
       {
-        "title": "OpenSSH 10.7",
-        "titleOriginal": "OpenSSH 10.7",
-        "url": "https://www.openssh.org/releasenotes.html",
-        "source": "openssh.org",
-        "score": 345,
-        "comments": 82,
-        "hnUrl": "https://news.ycombinator.com/item?id=51087429",
-        "date": "il y a 4 h"
+        "title": "Qu'est-ce qui entrera dans le domaine public en 2027 ?",
+        "titleOriginal": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "source": "publicdomainreview.org",
+        "score": 293,
+        "comments": 90,
+        "hnUrl": "https://news.ycombinator.com/item?id=51092981",
+        "date": "il y a 6 h"
       },
       {
-        "title": "Une odyssée SpaceX : pirater le terminal utilisateur Starlink",
-        "titleOriginal": "A SpaceX Odyssey: Hacking the Starlink User Terminal",
-        "url": "https://events.ccc.de/congress/2026/hub/en/event/40c3-3336-a-spacex-odyssey-hacking-the-starlink-user-terminal/",
-        "source": "events.ccc.de",
-        "score": 158,
-        "comments": 21,
-        "hnUrl": "https://news.ycombinator.com/item?id=51086990",
-        "date": "il y a 4 h"
+        "title": "C’est le moment de passer à DeClaude",
+        "titleOriginal": "Time to DeClaude",
+        "url": "https://de-claude.net/",
+        "source": "de-claude.net",
+        "score": 1230,
+        "comments": 263,
+        "hnUrl": "https://news.ycombinator.com/item?id=51093837",
+        "date": "il y a 5 h"
       },
       {
-        "title": "Violation majeure du registre officiel d’Ansible",
-        "titleOriginal": "Major Breach of Ansible's Official Registry",
-        "url": "https://lava.security/blog/ansible-galaxy-compromise",
-        "source": "lava.security",
-        "score": 22,
-        "comments": 3,
-        "hnUrl": "https://news.ycombinator.com/item?id=51090466",
-        "date": "il y a 59 min"
+        "title": "Les sites Web de Springer Nature sont hors ligne pendant plusieurs jours après une cyberattaque",
+        "titleOriginal": "Springer Nature websites offline for days after cyberattack",
+        "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+        "source": "science.org",
+        "score": 18,
+        "comments": 11,
+        "hnUrl": "https://news.ycombinator.com/item?id=51097345",
+        "date": "il y a 55 min"
       }
     ]
   },
