@@ -1,53 +1,45 @@
 {
-  "updatedAt": "2026-12-30T18:37:41.378Z",
+  "updatedAt": "2026-12-31T00:15:55.336Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
       "temp": 8,
       "feelsLike": 5,
-      "code": 61,
-      "wind": 17,
-      "humidity": 91
+      "code": 80,
+      "wind": 16,
+      "humidity": 89
     },
     "forecast": [
       {
-        "date": "2026-12-30",
-        "code": 61,
-        "tmax": 9,
-        "tmin": 8
-      },
-      {
         "date": "2026-12-31",
         "code": 80,
-        "tmax": 9,
+        "tmax": 8,
         "tmin": 5
       },
       {
         "date": "2027-01-01",
-        "code": 96,
-        "tmax": 9,
+        "code": 80,
+        "tmax": 10,
         "tmin": 4
       },
       {
         "date": "2027-01-02",
-        "code": 3,
+        "code": 80,
         "tmax": 6,
         "tmin": 2
+      },
+      {
+        "date": "2027-01-03",
+        "code": 85,
+        "tmax": 4,
+        "tmin": 0
       }
     ]
   },
   "twitch": {
-    "live": [
-      {
-        "user": "domingo",
-        "displayName": "Domingo",
-        "game": "Can 'Em All",
-        "viewers": 9506,
-        "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/3cdae7df-600c-4833-8dfe-8d2abc5a3b25-profile_image-300x300.png",
-        "url": "https://twitch.tv/domingo"
-      }
-    ],
+    "live": [],
     "offline": [
+      "domingo",
       "bastiui",
       "hardisk",
       "micode",
@@ -182,44 +174,44 @@
   "hackernews": {
     "items": [
       {
+        "title": "NIST – Transitions d'algorithmes cryptographiques",
+        "titleOriginal": "NIST – Cryptographic Algorithm Transitions",
+        "url": "https://csrc.nist.gov/projects/crypto-transitions",
+        "source": "csrc.nist.gov",
+        "score": 172,
+        "comments": 51,
+        "hnUrl": "https://news.ycombinator.com/item?id=51125724",
+        "date": "il y a 1 h"
+      },
+      {
         "title": "Ladybird est maintenant disponible pour Windows",
         "titleOriginal": "Ladybird is now available for Windows",
         "url": "https://ladybird.org/posts/windows-alpha/",
         "source": "ladybird.org",
-        "score": 383,
-        "comments": 152,
+        "score": 856,
+        "comments": 432,
         "hnUrl": "https://news.ycombinator.com/item?id=51120999",
-        "date": "il y a 1 h"
+        "date": "il y a 7 h"
       },
       {
         "title": "Comment fonctionnent les LLM : un guide intuitif et visuel",
         "titleOriginal": "How LLMs work, an intuitive and visual guide",
         "url": "https://www.jonathanlhuang.com/llms/",
         "source": "jonathanlhuang.com",
-        "score": 225,
-        "comments": 28,
+        "score": 663,
+        "comments": 140,
         "hnUrl": "https://news.ycombinator.com/item?id=51120884",
-        "date": "il y a 1 h"
+        "date": "il y a 7 h"
       },
       {
-        "title": "IBM met fin au parrainage des visas et donne aux employés jusqu'au 31 décembre pour se relocaliser ou quitter l'entreprise",
-        "titleOriginal": "IBM Ends Visa Sponsorship, Gives Workers Until Dec 31 to Relocate or Leave",
-        "url": "https://www.lawcommentary.com/articles/ibm-visa-green-card-sponsorship-december-31-deadline",
-        "source": "lawcommentary.com",
-        "score": 63,
-        "comments": 10,
-        "hnUrl": "https://news.ycombinator.com/item?id=51121758",
-        "date": "il y a 45 min"
-      },
-      {
-        "title": "Adopter l’USB-C",
-        "titleOriginal": "Embracing USB-C",
-        "url": "https://chuck.is/usb-c/",
-        "source": "chuck.is",
-        "score": 96,
-        "comments": 32,
-        "hnUrl": "https://news.ycombinator.com/item?id=51121362",
-        "date": "il y a 1 h"
+        "title": "Le problème du syndrome du personnage principal en cryptographie",
+        "titleOriginal": "Cryptography's Main-Character-Syndrome Problem",
+        "url": "https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html",
+        "source": "metzdowd.com",
+        "score": 99,
+        "comments": 36,
+        "hnUrl": "https://news.ycombinator.com/item?id=51125003",
+        "date": "il y a 2 h"
       }
     ]
   },
