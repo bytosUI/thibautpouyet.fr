@@ -1,38 +1,38 @@
 {
-  "updatedAt": "2026-12-31T06:59:58.658Z",
+  "updatedAt": "2026-12-31T15:11:13.254Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 6,
-      "feelsLike": 2,
+      "temp": 7,
+      "feelsLike": 3,
       "code": 3,
       "wind": 20,
-      "humidity": 85
+      "humidity": 70
     },
     "forecast": [
       {
         "date": "2026-12-31",
         "code": 80,
         "tmax": 8,
-        "tmin": 4
+        "tmin": 5
       },
       {
         "date": "2027-01-01",
         "code": 80,
-        "tmax": 10,
+        "tmax": 9,
         "tmin": 4
       },
       {
         "date": "2027-01-02",
-        "code": 80,
+        "code": 3,
         "tmax": 5,
-        "tmin": 0
+        "tmin": 1
       },
       {
         "date": "2027-01-03",
         "code": 85,
         "tmax": 4,
-        "tmin": 1
+        "tmin": 0
       }
     ]
   },
@@ -50,7 +50,89 @@
     ]
   },
   "youtube": {
-    "videos": []
+    "videos": [
+      {
+        "title": "BRUNO LE MAIRE ÉCRIVAIT DES ROMANS ÉROTIQUES ?",
+        "channel": "LEGEND",
+        "channelHandle": "legendmedia",
+        "videoId": "vIpFJnuMLt0",
+        "thumbnail": "https://i.ytimg.com/vi/vIpFJnuMLt0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vIpFJnuMLt0",
+        "publishedAt": "2026-12-31T15:00:17+00:00"
+      },
+      {
+        "title": "Ils ont menti au propriétaire pour obtenir leur local",
+        "channel": "Darons du Biz",
+        "channelHandle": "DaronsduBiz",
+        "videoId": "zRfdc4nbcXI",
+        "thumbnail": "https://i.ytimg.com/vi/zRfdc4nbcXI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=zRfdc4nbcXI",
+        "publishedAt": "2026-12-30T17:00:39+00:00"
+      },
+      {
+        "title": "J’ai changé de vie. Et mes objectifs dans tout ça ?",
+        "channel": "Ramy",
+        "channelHandle": "SneakyRamy",
+        "videoId": "2WHXQAn_lyc",
+        "thumbnail": "https://i.ytimg.com/vi/2WHXQAn_lyc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=2WHXQAn_lyc",
+        "publishedAt": "2026-12-30T17:00:02+00:00"
+      },
+      {
+        "title": "Mcfly présente ses excuses sur la mangue",
+        "channel": "Mcfly et Carlito",
+        "channelHandle": "LeFatShow",
+        "videoId": "vbM1mXipVJU",
+        "thumbnail": "https://i.ytimg.com/vi/vbM1mXipVJU/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=vbM1mXipVJU",
+        "publishedAt": "2026-12-30T16:29:51+00:00"
+      },
+      {
+        "title": "Après des mois sans douche… enfin un bain dans la foret.",
+        "channel": "17h17",
+        "channelHandle": "17heures17",
+        "videoId": "kfugdQjc-NI",
+        "thumbnail": "https://i.ytimg.com/vi/kfugdQjc-NI/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=kfugdQjc-NI",
+        "publishedAt": "2026-12-27T16:17:20+00:00"
+      },
+      {
+        "title": "INSIDERS #6 : La Silicon Valley nous veut-elle vraiment du bien ?",
+        "channel": "Silicon Carne 🌶️",
+        "channelHandle": "siliconcarnepod",
+        "videoId": "jRnnzd_s3d0",
+        "thumbnail": "https://i.ytimg.com/vi/jRnnzd_s3d0/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=jRnnzd_s3d0",
+        "publishedAt": "2026-12-23T17:00:08+00:00"
+      },
+      {
+        "title": "Ils ont réussi à se piéger tout seuls 💀",
+        "channel": "SQUEEZIE",
+        "channelHandle": "Squeezie",
+        "videoId": "ktRwRaGoNUc",
+        "thumbnail": "https://i.ytimg.com/vi/ktRwRaGoNUc/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=ktRwRaGoNUc",
+        "publishedAt": "2026-12-22T07:00:09+00:00"
+      },
+      {
+        "title": "INSTA VS RÉALITÉ : NOS VRAIS REGRETS 5 ANS APRÈS",
+        "channel": "Rachel & Emilien - Rénovation",
+        "channelHandle": "racheletemilien",
+        "videoId": "GRWlpzUIfeE",
+        "thumbnail": "https://i.ytimg.com/vi/GRWlpzUIfeE/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=GRWlpzUIfeE",
+        "publishedAt": "2026-12-20T09:37:53+00:00"
+      },
+      {
+        "title": "Rénovation complète du salon après 50 ans sans travaux",
+        "channel": "Paulygones",
+        "channelHandle": "Paulygones",
+        "videoId": "MUefDkgL5es",
+        "thumbnail": "https://i.ytimg.com/vi/MUefDkgL5es/hqdefault.jpg",
+        "url": "https://www.youtube.com/watch?v=MUefDkgL5es",
+        "publishedAt": "2026-12-12T13:00:05+00:00"
+      }
+    ]
   },
   "films": {
     "top5": []
@@ -72,13 +154,13 @@
       {
         "repo": "bytosUI/dailywater",
         "message": "Prénom personnalisable par utilisateur",
-        "time": "il y a 32 sem",
+        "time": "il y a 33 sem",
         "url": "https://github.com/bytosUI/dailywater/commit/2f501c88185f39ac7b819bdf5d887fee9c966789"
       },
       {
         "repo": "bytosUI/dailywater",
         "message": "Initial commit: DailyWater PWA",
-        "time": "il y a 32 sem",
+        "time": "il y a 33 sem",
         "url": "https://github.com/bytosUI/dailywater/commit/5ca4303b31b1cc2faa98b652ef7e94f33cd7b0be"
       },
       {
@@ -92,44 +174,44 @@
   "hackernews": {
     "items": [
       {
-        "title": "Transitions d'algorithmes cryptographiques",
-        "titleOriginal": "Cryptographic Algorithm Transitions",
-        "url": "https://csrc.nist.gov/projects/crypto-transitions",
-        "source": "csrc.nist.gov",
-        "score": 491,
-        "comments": 319,
-        "hnUrl": "https://news.ycombinator.com/item?id=51125724",
-        "date": "il y a 8 h"
+        "title": "Preuve de balise Claude Sift",
+        "titleOriginal": "Claude Sift Beacon Evidence",
+        "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+        "source": "github.com",
+        "score": 870,
+        "comments": 328,
+        "hnUrl": "https://news.ycombinator.com/item?id=51130170",
+        "date": "il y a 6 h"
       },
       {
-        "title": "Ladybird est maintenant disponible pour Windows",
-        "titleOriginal": "Ladybird is now available for Windows",
-        "url": "https://ladybird.org/posts/windows-alpha/",
-        "source": "ladybird.org",
-        "score": 1065,
-        "comments": 492,
-        "hnUrl": "https://news.ycombinator.com/item?id=51120999",
-        "date": "il y a 14 h"
+        "title": "ChatGPT Desktop télécharge du code local avec la formation et l'analyse désactivées",
+        "titleOriginal": "ChatGPT Desktop uploads local code with training and analytics off",
+        "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+        "source": "mooth.ai",
+        "score": 10,
+        "comments": 3,
+        "hnUrl": "https://news.ycombinator.com/item?id=51133672",
+        "date": "il y a 9 min"
       },
       {
-        "title": "Comment fonctionnent les LLM : un guide intuitif et visuel",
-        "titleOriginal": "How LLMs work, an intuitive and visual guide",
-        "url": "https://www.jonathanlhuang.com/llms/",
-        "source": "jonathanlhuang.com",
-        "score": 921,
-        "comments": 194,
-        "hnUrl": "https://news.ycombinator.com/item?id=51120884",
-        "date": "il y a 14 h"
+        "title": "Prompts de performance",
+        "titleOriginal": "Performance Prompts",
+        "url": "https://www.brendangregg.com/blog//2026-12-29/performance-prompts.html",
+        "source": "brendangregg.com",
+        "score": 99,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=51131787",
+        "date": "il y a 2 h"
       },
       {
-        "title": "Ordinateur, s'il vous plaît",
-        "titleOriginal": "Computer, Please",
-        "url": "https://computerplease.dev/",
-        "source": "computerplease.dev",
-        "score": 139,
-        "comments": 42,
-        "hnUrl": "https://news.ycombinator.com/item?id=51127216",
-        "date": "il y a 5 h"
+        "title": "JD.com va former 100 000 ingénieurs pour piloter des robots à distance",
+        "titleOriginal": "JD.com to train 100k engineers to run robots remotely",
+        "url": "https://heavytechasia.com/jd-com-to-train-100-000-engineers-to-run-robots-remotely/",
+        "source": "heavytechasia.com",
+        "score": 20,
+        "comments": 16,
+        "hnUrl": "https://news.ycombinator.com/item?id=51119503",
+        "date": "hier"
       }
     ]
   },
