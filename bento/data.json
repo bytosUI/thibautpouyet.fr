@@ -1,36 +1,36 @@
 {
-  "updatedAt": "2027-01-01T17:53:09.466Z",
+  "updatedAt": "2027-01-01T23:09:18.733Z",
   "weather": {
     "city": "Châlons-en-Champagne",
     "current": {
-      "temp": 7,
-      "feelsLike": 1,
+      "temp": 5,
+      "feelsLike": 0,
       "code": 80,
-      "wind": 34,
-      "humidity": 76
+      "wind": 20,
+      "humidity": 79
     },
     "forecast": [
       {
-        "date": "2027-01-01",
-        "code": 96,
-        "tmax": 9,
-        "tmin": 4
-      },
-      {
         "date": "2027-01-02",
-        "code": 3,
+        "code": 80,
         "tmax": 6,
         "tmin": 1
       },
       {
         "date": "2027-01-03",
         "code": 85,
-        "tmax": 4,
+        "tmax": 5,
         "tmin": 0
       },
       {
         "date": "2027-01-04",
         "code": 3,
+        "tmax": 4,
+        "tmin": 0
+      },
+      {
+        "date": "2027-01-05",
+        "code": 61,
         "tmax": 4,
         "tmin": 0
       }
@@ -174,43 +174,43 @@
   "hackernews": {
     "items": [
       {
-        "title": "localhost dispose de sous-domaines automatiques",
-        "titleOriginal": "localhost has automatic subdomains",
-        "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
-        "source": "charemza.name",
-        "score": 562,
-        "comments": 122,
-        "hnUrl": "https://news.ycombinator.com/item?id=51146184",
-        "date": "il y a 5 h"
-      },
-      {
         "title": "TREILLIS.3",
         "titleOriginal": "TRELLIS.3",
         "url": "https://microsoft.github.io/TRELLIS.3/",
         "source": "microsoft.github.io",
-        "score": 59,
-        "comments": 17,
+        "score": 585,
+        "comments": 188,
         "hnUrl": "https://news.ycombinator.com/item?id=51148915",
-        "date": "il y a 46 min"
+        "date": "il y a 6 h"
       },
       {
-        "title": "Et si le goulot d'étranglement était la demande de logiciels, et non l'offre ?",
-        "titleOriginal": "What if the bottleneck is software demand, not supply?",
-        "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
-        "source": "codemanship.wordpress.com",
-        "score": 69,
-        "comments": 63,
-        "hnUrl": "https://news.ycombinator.com/item?id=51147917",
-        "date": "il y a 2 h"
+        "title": "Show HN : OoOpsie – Simulateur de pipeline hors service et explorateur interactif",
+        "titleOriginal": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+        "url": "https://ooopsie.dev/",
+        "source": "ooopsie.dev",
+        "score": 108,
+        "comments": 87,
+        "hnUrl": "https://news.ycombinator.com/item?id=51146566",
+        "date": "il y a 9 h"
       },
       {
-        "title": "Journée du domaine public 2027 dans le domaine de la littérature",
-        "titleOriginal": "Public Domain Day 2027 in Literature",
-        "url": "https://standardebooks.org/blog/public-domain-day-2027",
-        "source": "standardebooks.org",
-        "score": 90,
-        "comments": 15,
-        "hnUrl": "https://news.ycombinator.com/item?id=51147592",
+        "title": "Demandez à HN : Quels outils utilisez-vous pour éviter le verrouillage de l'IA ?",
+        "titleOriginal": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
+        "source": "news.ycombinator.com",
+        "score": 52,
+        "comments": 70,
+        "hnUrl": "https://news.ycombinator.com/item?id=51147014",
+        "date": "il y a 8 h"
+      },
+      {
+        "title": "L'ePub de l'édition 1931 de Joy of Cooking est prêt pour votre téléphone ou votre liseuse",
+        "titleOriginal": "The 1931 Joy of Cooking’s ePub is ready for your phone or e-reader",
+        "url": "https://blog.archive.org/2027/01/01/the-1931-joy-of-cookings-epub-is-ready-for-your-phone-or-e-reader/",
+        "source": "blog.archive.org",
+        "score": 95,
+        "comments": 22,
+        "hnUrl": "https://news.ycombinator.com/item?id=51151577",
         "date": "il y a 2 h"
       }
     ]
